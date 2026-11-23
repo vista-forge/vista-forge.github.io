@@ -100,19 +100,78 @@ couplings with other packages, and the largest routines.</li>
 <li><strong>Missing routines</strong> — a routine this VistA names but does not hold is
 shown as missing, with who calls it and what names it, and one command
 lists them all.</li>
+<li><strong>The environment</strong> — the sidebar's top view checks what Compass works
+with: the <code dir="auto">m</code> and <code dir="auto">v</code> tools; every engine this machine names, with
+what it is doing and a button that starts a stopped one; and whether
+the M and VistA Standard Libraries are installed and intact on the
+chosen VistA, with install and back-out from the builds Compass
+carries.</li>
 </ul>
 <div class="sl-heading-wrapper level-h2"><h2 id="getting-started">Getting started</h2><a class="sl-anchor-link" href="#getting-started"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Getting started”</span></a></div>
-<p>Install m-vscode, then this extension (VS Code 1.125 or later), with <code dir="auto">m</code>
-and <code dir="auto">v</code> on your machine and the VistA in this machine's instance file
-(add one with <code dir="auto">m instance create</code>, and its login with
-<code dir="auto">m instance login</code>). Choose the VistA with <strong>VistA Compass: Choose the
-VistA…</strong>, which offers the VistA instances <code dir="auto">m instance list</code> names; the
-Libraries section reads m-stdlib and v-stdlib on the same VistA. Compass
-then builds that VistA's tables by itself; or run <strong>VistA Compass: Build
-Tables from the Connected VistA</strong>. <code dir="auto">m</code> and <code dir="auto">v</code> read the instance and
-logins files themselves, however VS Code was started. Build again
-whenever you want the tables to catch up with the VistA. Install VistA Atlas to add the documentation
-jumps.</p>
+<p>Compass runs in VS Code 1.125 or later, beside m-vscode, and does its
+work with the <code dir="auto">m</code> and <code dir="auto">v</code> tools, so you need them on your machine with
+your engine's driver: <code dir="auto">m-ydb</code> for YottaDB, <code dir="auto">m-iris</code> for IRIS. It reads
+the VistA you name in this machine's instance file, the file <code dir="auto">m</code> and
+<code dir="auto">v</code> use. The <a href="https://vista-forge.github.io/forge-docs/start/">start pages</a> walk the same tools at a
+terminal.</p>
+<ol>
+<li>
+<p><strong>Name your VistA</strong>, once, at a terminal. A YottaDB VistA in a
+Docker container:</p>
+<div class="expressive-code"><link rel="stylesheet" href="/forge-docs/_astro/ec.w36nc.css"><script type="module" src="/forge-docs/_astro/ec.0vx5m.js"></script><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="plaintext"><code><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">m instance create myvista --engine ydb --container &lt;container&gt; --start</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="m instance create myvista --engine ydb --container <container> --start"><div></div></button></div></figure></div>
+<p>An IRIS VistA reached at its web address, with your IRIS account;
+<code dir="auto">m instance login set</code> asks for the password without showing it and
+keeps it in a file only you can read:</p>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="plaintext"><code><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">m instance create myvista --engine iris --url &lt;web-address&gt; --login mylogin --set namespace=&lt;namespace&gt; --start</span></div></div><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">m instance login set mylogin --user &lt;user&gt;</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="m instance create myvista --engine iris --url <web-address> --login mylogin --set namespace=<namespace> --startm instance login set mylogin --user <user>"><div></div></button></div></figure></div>
+</li>
+<li>
+<p><strong>Mark it as a VistA</strong> with a <code dir="auto">v</code> profile. Compass offers only an
+instance that a profile names; m-vscode, which works on any M engine,
+needs only the instance.</p>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="plaintext"><code><div class="ec-line"><div class="code"><span style="--0:#d6deeb;--1:#403f53">v profile create myvista</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="v profile create myvista"><div></div></button></div></figure></div>
+</li>
+<li>
+<p><strong>Install m-vscode, then Compass</strong>, each from its <code dir="auto">.vsix</code> file
+(Extensions view, then Install from VSIX…). If <code dir="auto">m</code> and <code dir="auto">v</code> are not on
+VS Code's path, set <code dir="auto">mLanguageTools.serverPath</code> and
+<code dir="auto">vistaCompass.libraries.vPath</code> in your user settings.</p>
+</li>
+<li>
+<p><strong>Open the VistA Compass sidebar</strong> from its icon in the activity bar.
+Its top view, Environment, has three sections. Tools checks that <code dir="auto">m</code>
+and <code dir="auto">v</code> answer. Engines has a row for each instance on this machine,
+saying whether its engine is free, busy, in use by another run or
+not running, and offers <strong>Start Engine…</strong> on a stopped one whose
+entry allows it (the <code dir="auto">--start</code> above). Libraries reads m-stdlib and v-stdlib on the chosen
+VistA.</p>
+</li>
+<li>
+<p><strong>Choose the VistA</strong> with <strong>VistA Compass: Choose the VistA…</strong>, from
+the command palette or the status bar, which then names it. The
+choice is kept for this machine, not for a workspace.</p>
+</li>
+<li>
+<p><strong>Install the libraries</strong> from the Libraries section: <strong>Install…</strong> on
+the m-stdlib row, then on the v-stdlib row, which is built on it.
+Compass carries both builds, so there is nothing to download. Each
+install shows its preview and asks before it changes the VistA, and
+the row then says whether the build is installed and every part
+matches. Compass reads part of its tables through v-stdlib, so both
+must be on the VistA before its tables can be built. <strong>Back Out…</strong>
+takes a library off again, v-stdlib first.</p>
+</li>
+<li>
+<p><strong>Build the tables.</strong> Choosing a VistA that has no tables builds
+them; if that build stopped because v-stdlib was not installed yet,
+run <strong>VistA Compass: Build Tables from the Connected VistA</strong> now. It
+copies every routine with <code dir="auto">m sync pull</code>, reads five FileMan files
+with <code dir="auto">v db rows</code>, and builds one database for that VistA in VS
+Code's own storage. Build again whenever you want the tables to
+catch up with the VistA.</p>
+</li>
+</ol>
+<p>Then open any routine, or pick one in All Routines. Install VistA Atlas
+to add the documentation jumps.</p>
 <p>The source is at
 <a href="https://github.com/vista-forge/vista-compass">github.com/vista-forge/vista-compass</a>.</p>
 <p>The pages of this chapter are hand-written in <code dir="auto">vista-compass</code>'s <code dir="auto">manual/</code> and held to the manual standard in that repository's own gate. This chapter has no generated half: the repository ships no command contract.</p>

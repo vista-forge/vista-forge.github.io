@@ -312,7 +312,7 @@ mutation that cannot be honestly undone.</em> Scripts and CI gate on it directly
 <p><strong>Environment (read by the driver, never on the command line):</strong></p>
 <ul>
 <li>YDB: <code dir="auto">M_YDB_BIN</code> (the engine itself comes from the instance: its container, transport, gbldir and routines)</li>
-<li>IRIS, foia over its web interface (an instance cannot reach it that way yet): <code dir="auto">M_IRIS_BASE_URL</code> (full Atelier path ending <code dir="auto">…/api/atelier/v1/</code>), <code dir="auto">M_IRIS_NAMESPACE</code>, <code dir="auto">M_IRIS_USER</code>, <code dir="auto">M_IRIS_PASSWORD</code></li>
+<li>IRIS over its web interface: nothing. The instance's entry gives the web address (its <code dir="auto">url</code>, the full Atelier path ending <code dir="auto">…/api/atelier/v1/</code>) and the namespace, its <code dir="auto">login</code> names the user and password kept in the logins file (<code dir="auto">m instance login set</code>), and the driver is given those and none of the shell's <code dir="auto">M_IRIS_*</code></li>
 <li>Attestation: <code dir="auto">VPKG_ATTEST_KEY</code> (hex ed25519 seed, for <code dir="auto">--sign</code>), <code dir="auto">VPKG_ATTEST_PUBKEY</code> (hex public key, default for <code dir="auto">attest verify --trust</code>)</li>
 </ul>
 <p><strong>Files v-pkg reads/writes alongside a <code dir="auto">.KID</code>:</strong></p>
