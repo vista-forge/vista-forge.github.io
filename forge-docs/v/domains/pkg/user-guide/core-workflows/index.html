@@ -92,6 +92,18 @@ runs the capture guard that <code dir="auto">--commit</code> with the same flags
 engine reads and this folder's install record, and reports its refusal (for example
 <code dir="auto">DIRTY_STATE</code>) with the code, exit and words the commit would give; it writes no file
 and, with <code dir="auto">--heal</code>, purges nothing.</p>
+<p>The preview and the install's answer each <strong>name a routine whose copy on the system is
+not the "before" its patch names</strong> (<code dir="auto">routinesNotBefore</code>): the routine, the checksum the
+patch names and the one the system holds, or that the routine is not there. The install
+goes on; nothing is refused for it.</p>
+<p>Before it changes anything, a committed install <strong>reads what the system holds of
+everything the build sends</strong>: every node of each Kernel entry, of each field of a
+file's definition, and of each new-style index of a file the build sends an index for,
+by full global reference; and, for a file sent whole, the file's own name, access and
+description in <code dir="auto">^DIC</code>. It keeps that read in its own record (see
+<a href="/forge-docs/v/domains/pkg/user-guide/attestation/">Attestation</a>). When the read does not answer, the install goes on
+and its answer says that a back-out of it will not compare (<code dir="auto">beforeNotRead</code>). An
+install run with <code dir="auto">--no-attest</code> keeps none.</p>
 <p><strong>An upgrade from a folder that holds no record of the earlier install.</strong> Routines
 that match what the build ships, with no install entry of the build's own, are
 normally leftovers of a crashed run, and the capture guard refuses them
@@ -161,6 +173,22 @@ delete it reads back that the <code dir="auto">#9.7</code> entry and everything 
 (<code dir="auto">verifyClean</code> in the answer). The negated form of <code dir="auto">--verify</code>, shown in
 <code dir="auto">v pkg uninstall --help</code>, is the one way to skip that read; <code dir="auto">--verify</code> itself is still
 accepted and changes nothing.</p>
+<p>The same read-back <strong>compares the system after the back-out with the system before the
+install</strong>. It reads again every reference the install kept, and names every value that
+did not come back (<code dir="auto">notAsBefore</code>): where it is, what it was and what it is now, with
+how many values it compared (<code dir="auto">beforeCompared</code>). When one did not come back the answer
+is not <code dir="auto">clean</code>: <code dir="auto">verifyClean</code> is <code dir="auto">dirty</code>, the command exits 3 (<code dir="auto">VERIFY_CLEAN_FAILED</code>),
+and the patch's line stays in Kernel's patch history. Three differences count as the
+same value: empty pieces at a value's end (<code dir="auto">A^B</code> and <code dir="auto">A^B^^</code>), a node that is there
+now, empty, where none was before, and the time stamps the system writes by itself (an
+option's <code dir="auto">99)</code> and <code dir="auto">99.1)</code>, a protocol's <code dir="auto">99)</code>). A node that was there and is gone is
+always named, empty or not.</p>
+<p>A build whose install kept no "before" (installed by an earlier version of the tool,
+with <code dir="auto">--no-attest</code>, or from a folder with no record) is <strong>not compared</strong>: the answer
+says so and why (<code dir="auto">beforeNotCompared</code>), <code dir="auto">verifyClean</code> is <code dir="auto">not-compared</code>, never <code dir="auto">clean</code>,
+the command exits 0, and the patch's line stays in Kernel's patch history. A build
+that sends routines only has nothing to compare and answers as before. The comparison
+names what a back-out lost; it repairs nothing.</p>
 <p>A build that another package's routines on the instance still call is <strong>refused</strong> (<code dir="auto">STILL_NEEDED</code>, exit 4), in
 the preview as in the commit, before anything is written: an m-stdlib (<code dir="auto">MSL</code>) build while
 v-stdlib's routine <code dir="auto">VSLAPI</code> is on the instance, because v-stdlib's routines call

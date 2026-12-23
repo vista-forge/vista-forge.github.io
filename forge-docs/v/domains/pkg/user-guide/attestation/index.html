@@ -65,7 +65,11 @@ which of those the install deleted at the site (<code dir="auto">componentDeleti
 exit code, and timestamp. The record of an install also holds what the
 system held of each entry and each field of a file when the install had finished
 (<code dir="auto">heldEntries</code>, <code dir="auto">heldFields</code>); such a record is tagged <code dir="auto">vpkg-attest/6</code>. One that holds
-none and names a deletion is tagged <code dir="auto">vpkg-attest/5</code>, and every other one <code dir="auto">vpkg-attest/4</code>.</p>
+none and names a deletion is tagged <code dir="auto">vpkg-attest/5</code>, and every other one <code dir="auto">vpkg-attest/4</code>.
+The record an install writes before it changes anything holds what the system held then
+of everything the build sends, each value under its full global reference
+(<code dir="auto">systemBefore</code>), and is tagged <code dir="auto">vpkg-attest/7</code>; <code dir="auto">uninstall</code> compares the system after
+the back-out with it.</p>
 <p>Two layered protections:</p>
 <ul>
 <li><strong>Hash chain (always):</strong> each record carries <code dir="auto">prevHash</code> = the prior record's hash, so
