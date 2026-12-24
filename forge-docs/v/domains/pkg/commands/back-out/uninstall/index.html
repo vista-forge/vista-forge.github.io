@@ -155,6 +155,12 @@
 <td>Sign each record with a detached ed25519 signature (key from $VPKG_ATTEST_KEY, a hex 32-byte seed) — tamper-RESISTANT, not just tamper-evident.</td>
 </tr>
 <tr>
+<td><code dir="auto">--build NAME</code></td>
+<td><code dir="auto">string</code></td>
+<td>—</td>
+<td>The build to back out, by its install name, when the file holds more than one. Each run backs out one build; take the last one installed first. Without it such a file is refused, and the refusal names its builds.</td>
+</tr>
+<tr>
 <td><code dir="auto">--commit</code></td>
 <td><code dir="auto">bool</code></td>
 <td>—</td>
@@ -188,7 +194,7 @@
 <td><code dir="auto">--verify</code></td>
 <td><code dir="auto">bool</code></td>
 <td><code dir="auto">true</code></td>
-<td>On unless --no-verify is given. Confirm the back-out took (verify-clean): after a restore/back-out it reads the routines again and holds them to the re-applied artifact (a value the build added to a record where the pre-image has none is read again with or without this flag; the rest of a record is not; fields a restore put back are read again with or without this flag); after a delete the #9.7 entry and every routine (with its ROUTINE file entry), component record and file it deleted read back gone.</td>
+<td>On unless --no-verify is given. Confirm the back-out took (verify-clean): after a restore/back-out it reads the routines again and holds them to the re-applied artifact (a value the build added to a record where the pre-image has none is read again with or without this flag; the rest of a record is not; fields a restore put back are read again with or without this flag); after a delete the #9.7 entry and every routine (with its ROUTINE file entry), component record and file it deleted read back gone. Either way it then reads every value of the entries, file definitions and cross-references the build sends and holds them to what the install read before it changed anything: a value that is not as it was is named and the answer is not clean; an install that kept no such reading is said not to have been compared.</td>
 </tr>
 <tr>
 <td><code dir="auto">--deregister</code></td>
@@ -204,6 +210,7 @@
 <ul>
 <li><a href="/forge-docs/v/domains/pkg/commands/errors/#code-bad-instance-file"><code dir="auto">BAD_INSTANCE_FILE</code></a></li>
 <li><a href="/forge-docs/v/domains/pkg/commands/errors/#code-bad-logins-file"><code dir="auto">BAD_LOGINS_FILE</code></a></li>
+<li><a href="/forge-docs/v/domains/pkg/commands/errors/#code-build-not-in-file"><code dir="auto">BUILD_NOT_IN_FILE</code></a></li>
 <li><a href="/forge-docs/v/domains/pkg/commands/errors/#code-instance-file-no-place"><code dir="auto">INSTANCE_FILE_NO_PLACE</code></a></li>
 <li><a href="/forge-docs/v/domains/pkg/commands/errors/#code-instance-kind-unresolved"><code dir="auto">INSTANCE_KIND_UNRESOLVED</code></a></li>
 <li><a href="/forge-docs/v/domains/pkg/commands/errors/#code-instance-no-login"><code dir="auto">INSTANCE_NO_LOGIN</code></a></li>

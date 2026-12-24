@@ -183,6 +183,12 @@ same value: empty pieces at a value's end (<code dir="auto">A^B</code> and <code
 now, empty, where none was before, and the time stamps the system writes by itself (an
 option's <code dir="auto">99)</code> and <code dir="auto">99.1)</code>, a protocol's <code dir="auto">99)</code>). A node that was there and is gone is
 always named, empty or not.</p>
+<p>One date is left out of the count: the one FileMan keeps on the definition of a whole
+file or subfile (<code dir="auto">^DD(&lt;number&gt;,0,"DT")</code>). The install writes the definition again, and
+the back-out keeps a file the system already had, so afterwards that date is the
+install's day. Such a date that differs does not make the answer <code dir="auto">dirty</code>; it is named
+apart, under <code dir="auto">datesNotCounted</code> and after <code dir="auto">not counted:</code> in the text. A field of the
+definition that differs is still counted.</p>
 <p>A build whose install kept no "before" (installed by an earlier version of the tool,
 with <code dir="auto">--no-attest</code>, or from a folder with no record) is <strong>not compared</strong>: the answer
 says so and why (<code dir="auto">beforeNotCompared</code>), <code dir="auto">verifyClean</code> is <code dir="auto">not-compared</code>, never <code dir="auto">clean</code>,

@@ -112,6 +112,14 @@ node) was not compared: FileMan sets it to the day whenever it files a
 cross-reference made of the field, compiles again the input templates that
 hold it, which a patch's own install code can ask for (<code dir="auto">DIEZ^DIKCUTL3</code>), or
 has the field's definition edited.</p>
+<p>The back-out's comparison of the system with what it held before the install
+left out one more date, the one FileMan keeps on the definition of a whole file
+or subfile (<code dir="auto">^DD(&lt;number&gt;,0,"DT")</code>). The install had written the definition
+again, and its date with it, and the back-out kept a file the system already
+had. A date that differed was not counted among the values compared and did not
+make the back-out <code dir="auto">dirty</code>; the answer named it, with what it was and what it was
+now, under <code dir="auto">datesNotCounted</code> in the <code dir="auto">-o json</code> answer and after <code dir="auto">not counted:</code> in
+the text. A field of the definition that differed was still counted.</p>
 <p>For an entry of any other type, <code dir="auto">verify</code> said in its answer how much it had
 compared: under <code dir="auto">compared</code> in the <code dir="auto">-o json</code> answer, with one value for each
 component, and beside each component in the text, after <code dir="auto">ok</code>. The value <code dir="auto">whole</code>
