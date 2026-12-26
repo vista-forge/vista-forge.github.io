@@ -61,7 +61,7 @@ the order a newcomer would meet them: a module is scaffolded, formatted and
 linted, a library label is looked up, its tests fail and then pass, the
 engine is inspected and its routines synced, and the toolchain itself is
 checked and set up.</p>
-<p><strong>How these were captured.</strong> Every block, but for the five named below, was
+<p><strong>How these were captured.</strong> Every block, but for the seven named below, was
 a live run made on 2026-12-14 with <code dir="auto">m</code> built from commit <code dir="auto">4ef989a</code> and
 m-stdlib at <code dir="auto">v0.17.0-273-g803d075</code> (<code dir="auto">git describe --tags</code> of its checkout;
 it installs as <code dir="auto">v0.17.0</code>), against the two
@@ -75,7 +75,11 @@ block's commands into a fresh shell in a terminal 100 columns wide, with
 project, so what you see is what a new reader's terminal shows.
 It also holds the steps a block does not show, such as a file written or a
 second terminal.</p>
-<p>Five blocks are not from that run, and the text beside each says so. On the
+<p>Seven blocks are not from that run. On the Engine page, the <code dir="auto">m engine status</code>
+runs on <code dir="auto">test-ydb</code> and <code dir="auto">test-iris</code> were made again on 2026-12-25, when that
+command's text became one table, and its run on <code dir="auto">gone-ydb</code> is the output of
+m-cli's own test over a stand-in driver. The text beside each of the other
+five says so. On the
 Engine page, the <code dir="auto">m instance check</code> block and the <code dir="auto">--instance iris</code> blocks
 of <code dir="auto">engine up</code> and <code dir="auto">down</code>, <code dir="auto">engine health</code> and <code dir="auto">engine jobs</code> are the output
 of m-cli's own tests against a scripted driver, as those tests stand at

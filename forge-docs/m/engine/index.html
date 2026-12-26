@@ -70,7 +70,7 @@
 </tr>
 <tr>
 <td><a href="/forge-docs/m/engine/engine/status/"><code dir="auto">m engine status</code></a></td>
-<td>Probe a live engine via its driver: running / healthy / version (reachability + W $ZV gate), then what is on the other end: the driver's brief facts, under their groups, one per line, as the driver words them (--full or -v for everything it can read; a driver that reports no facts on this route says so in one line). Exits 4 when the engine is not ready: ENGINE_DOWN when it is not running, ENGINE_UNHEALTHY when it is running but not healthy; the report is printed either way.</td>
+<td>Probe a live engine via its driver: running / healthy / version (reachability + W $ZV gate), then what is on the other end: the driver's brief facts, as the driver words them. One table, in a box on a color terminal, its notes numbered under it (--full or -v for everything the driver can read, under its groups; a driver that reports no facts on this route says so in one line). Exits 4 when the engine is not ready: ENGINE_DOWN when it is not running, ENGINE_UNHEALTHY when it is running but not healthy; the report is printed either way.</td>
 </tr>
 <tr>
 <td><a href="/forge-docs/m/engine/engine/exec/"><code dir="auto">m engine exec</code></a></td>
