@@ -15,7 +15,9 @@ bottom.
 
 ## The shape, which is the decision
 
-1. **Hero** (`#vista`): what VistA is today, then three short columns (the same
+1. **Hero** (`#vista`): VistA today as four cards (one platform, one common core,
+   one database technology, one cloud), the line that Forge builds on that
+   foundation, then three short columns (the same
    foundations as Epic; built by VA for veteran care; what Forge adds), then ONE
    button, the toolkit download.
 2. **The three words as three cards**, each with its claim in a line: *safe,
@@ -36,6 +38,8 @@ bottom.
 * The **common core** (about 4 million lines) is the centerpiece of the story.
   The page says Forge provides the tools for it, never that Forge manages VA's
   systems: it has run on demonstration systems only.
+* Say **one database technology**, not "one database": each of the 130 systems
+  has its own. "The same as Epic" is said of the database platform.
 * Positive, forward-looking wording for technical readers; no next steps, no
   proposals to VA. Source code is "available on request"; the toolkit is the
   public download.
