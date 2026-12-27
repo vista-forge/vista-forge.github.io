@@ -368,6 +368,47 @@ document.documentElement.className += " js";
         the checks before every push and again every night. An AI gets clear feedback at every step,
         and people get the evidence they need to judge its work.
       </p>
+
+      <!-- Measured 27 December 2026 with m 0.5.0 (commit 627245e): m lint
+           with all 59 rules over every routine of both exports. vista-vehu:
+           39,421 routines, 4,152,110 lines, 255 with a parse error.
+           vista-foia: 37,773 routines, 4,349,999 lines, 191 with a parse
+           error. The two share most of their code: never add them together.
+           The database: 155,556,654 nodes rebuilt and compared 4-5 December
+           2026 (vista-vehu's README); 332 differ, all declared in advance. -->
+      <h3>Proven across all of VistA&#8217;s code</h3>
+      <p class="section__intro">
+        VistA Forge&#8217;s tools work on the whole of VistA, not on samples. On 27 December 2026 they
+        read and checked every routine in a complete demonstration VistA system.
+      </p>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat__num">39,421</div>
+          <div class="stat__label">routines, every one in the system, read and checked. More than 99% parse without a single error</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num">4.15 million</div>
+          <div class="stat__label">lines of code checked against 59 rules for correctness, security, portability and style</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num">459,362</div>
+          <div class="stat__label">calls from one routine to another, each looked up in the whole system to confirm that its target exists</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num">155 million</div>
+          <div class="stat__label">database entries: a complete VistA, code and database, written out as files, rebuilt from them and compared with the original in early December 2026</div>
+        </div>
+      </div>
+      <p class="section__intro">
+        The same checks ran on every routine of VA&#8217;s own public release of VistA: 37,773 routines
+        and 4.35 million lines, on InterSystems IRIS.
+      </p>
+      <p class="section__intro">
+        <strong>This is how the tools raise the quality of VistA.</strong> They apply the rules of
+        VA&#8217;s own code checker and coding standard, and add modern ones for security, concurrency
+        and portability. A developer or an AI can check a change against the entire system before it
+        is installed, so each change can leave VistA&#8217;s code better than it was.
+      </p>
     </div>
 
     <figure class="fig">

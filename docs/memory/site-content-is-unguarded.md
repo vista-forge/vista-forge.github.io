@@ -87,3 +87,13 @@ All three are private to the operator:
   https://claude.ai/artifact/6rDV2TYnoYuy1PUhJaR2bJ
 - A copy of the page as designed on 2026-12-27, with the section bar:
   https://claude.ai/artifact/M3LCBkoeMNukDwGNjxhyWM
+
+**Re-measuring "Proven across all of VistA's code" (2026-12-27).** `m lint
+--profile all` over a whole export takes about an hour, because it lints one
+routine at a time (about 0.1 s each). Copy the routines flat into scratch,
+split them into eight folders, and give each run a config whose `[lint]
+outside_routines` names the full flat copy, so calls still resolve against the
+whole system: under 10 minutes for eight at once. `m fmt --check` stops at the
+first file with a syntax error, so leave those files out. Never publish the
+total number of findings: `M-MOD-024` dominates the errors and is unchecked
+for false alarms on VistA's code.
