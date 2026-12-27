@@ -51,7 +51,7 @@ can be linked to:
 | `#/explore/cprs-configuration` | the CPRS configuration dashboard, in a frame |
 | `#/explore/cprs-web-mock` | the CPRS web mock, this site's own `/cprsweb/`, in a frame |
 | `#/docs/forge-reference` | the generated `m`/`v` surface reference, in a frame, opened on its stack map (`/forge-docs/map/`): the whole stack drawn as layers, each part a link into its chapter |
-| `#/docs/forge-reference/<book>` | the same, opened at one of its six books: `v`, `vsl`, `m`, `msl`, `devbox`, `products` (VSCode) |
+| `#/docs/forge-reference/<book>` | the same, opened at one of its five books: `v`, `vsl`, `m`, `msl`, `products` (VSCode) |
 | `#/docs/vdocs` | VistA Docs' orientation page, titled *VistA Documentation*, this site's own `/vdocs-library/`, in a frame (same origin): what the Inventory and the Library hold, and how the web app and the MCP server read one index; its two links open the next two routes |
 | `#/docs/vdocs/library` | the Library — the VA's own manuals, full-text searchable — served live by vdocs-web from the project's host, in a frame |
 | `#/docs/vdocs/inventory` | the same app opened on its Inventory (`/vdocs/#inventory`): every file the VA Software Document Library lists |
@@ -255,7 +255,7 @@ this one's. The reference has no theme control; it still applies a saved
 **The Docs menu is two entries** (operator, 2026-11-08): *VistA Forge Docs*, the reference's stack
 map, and *VistA Docs*, whose orientation page (`/vdocs-library/`) is titled *VistA Documentation*. Both
 keep plain generic names: the VA Software Document Library (VDL) is named once, as the source, and
-called the catalog after that. The reference's six books are reached from its own map and sidebar; their routes
+called the catalog after that. The reference's five books are reached from its own map and sidebar; their routes
 (`#/docs/forge-reference/<book>`) stay, so older links keep working.
 
 ⚠️ **The two navs no longer agree, and the drift is now hidden rather than

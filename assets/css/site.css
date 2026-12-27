@@ -745,6 +745,7 @@ html:not(.js) .menu:focus-within .menu__panel { display: block; }
   padding: 0;
   list-style: none;
 }
+.xstats__date { margin: 0.45rem 0 0; font-size: 0.78rem; color: var(--text-faint); }
 .xstat {
   padding: 0.55rem 0.7rem;
   border: 1px solid var(--border);
@@ -878,9 +879,8 @@ body.is-framed {
 /* ---------- hero ---------- */
 
 .hero {
-  /* the lead paragraph is the last thing here now — the button row and the
-     "below:" note that used to follow it are gone, so the page reaches the
-     three claims sooner (operator, 2026-09-20) */
+  /* what VistA is, then three short columns, then the one download button
+     (operator, 2026-12-27) */
   padding: 1.75rem 0 2.75rem;
   border-bottom: 1px solid var(--border);
   background:
@@ -929,13 +929,21 @@ body.is-framed {
   margin: 0 0 2rem;
 }
 .hero__lead strong { color: var(--text); font-weight: 600; }
-/* the second paragraph is the punch: shorter, tighter to the first, and it is
-   the one sentence a reader in a hurry should leave with */
-.hero__lead--punch {
-  margin-top: -1.2rem;
-  font-size: 1.1rem;
-  color: var(--text);
+.hero__lead--first { font-size: 1.16rem; margin-bottom: 0.6rem; }
+.hero__h {
+  font-size: 1.16rem;
+  line-height: 1.3;
+  letter-spacing: -0.012em;
+  margin: 0 0 0.5rem;
 }
+.hero__cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.6rem 2.2rem;
+}
+@media (max-width: 900px) { .hero__cols { grid-template-columns: minmax(0, 1fr); } }
+.hero__cols p { margin: 0; font-size: 0.96rem; color: var(--text-dim); max-width: 66ch; }
+.hero__go { margin: 2rem 0 0; }
 
 .cta-row {
   display: flex;
@@ -1011,6 +1019,8 @@ body.is-framed {
   margin: 0 0 2.5rem;
 }
 .section__intro strong { color: var(--text); font-weight: 600; }
+.section__intro--after { margin-top: 1.6rem; }
+.section__intro--last { margin: 1.6rem 0 0; }
 
 h3 {
   font-size: 1.12rem;
@@ -1244,8 +1254,10 @@ h3 {
   gap: 1rem;
   margin-bottom: 2.5rem;
 }
+.stats--three { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 900px) { .stats { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 480px) { .stats { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .stats--three { grid-template-columns: 1fr; } }
 
 .stat {
   border: 1px solid var(--border);

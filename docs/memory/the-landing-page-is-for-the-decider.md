@@ -15,17 +15,26 @@ bottom.
 
 ## The shape, which is the decision
 
-1. **Hero** — what VistA is, what it never had, what Forge adds. No buttons, no
-   "see below" note: the operator cut both as filler (2026-09-20) so the claims
-   reach the first screen.
-2. **The three words as three cards**, each carrying the question it answers —
-   *can you prove a change is safe* · *can anyone but a specialist work on it* ·
-   *can it move at today's speed*.
-3. **One section per claim**: a figure, then three columns — **what it is · how
+1. **Hero** (`#vista`): what VistA is today, then three short columns (the same
+   foundations as Epic; built by VA for veteran care; what Forge adds), then ONE
+   button, the toolkit download.
+2. **The three words as three cards**, each with its claim in a line: *safe,
+   tested, reversible change* · *current tools for a proven language* · *the same
+   checks for people and AI*.
+3. **One section per claim**: a figure, then three columns: **what it is · how
    it works · what it is worth**.
-4. **`#technical`** — ONE fold, shut, holding everything else unedited: the
-   numbers, the developer tooling, the stack, why registries, every repository,
-   the design principles.
+4. **`#evidence`**: the latest dated run on the two live demonstration systems.
+5. **`#technical`**: ONE fold, shut, holding everything else.
+
+## What the operator settled for the text (2026-12-27)
+
+* Compare VistA with **Epic only**: same M language and database, both on IRIS.
+  Name no other record system, and keep every kind of VA politics off the page.
+* **Exactly 130** VistA systems, never "about". **99.62%** is our own count by
+  line between two systems (foia and vehu), so the page says "two systems".
+* Positive, forward-looking wording for technical readers; no next steps, no
+  proposals to VA. Source code is "available on request"; the toolkit is the
+  public download.
 
 ⚠️ **"How does it work" is a technical detail and belongs in the fold.** The
 temptation on every future edit is to move a good technical fact up because it

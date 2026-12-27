@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VistA Forge — The VistA system, re-engineered</title>
-<meta name="description" content="VistA Forge gives M the developer experience every other language takes for granted: format, lint, a real language server, unit tests with coverage against a live engine, 63 standard-library modules in two libraries, and VistA patches that provably install and provably back out. Identical on YottaDB and InterSystems IRIS — and every surface an AI agent needs is a generated, gated artifact, not prose it has to infer.">
+<title>VistA Forge: AI re-engineering the VistA system</title>
+<meta name="description" content="VistA Forge adds a modern engineering layer beside VistA, the veteran healthcare platform of the US Department of Veterans Affairs: automated tests, command-line tools, libraries and searchable references that developers and AI agents use to maintain, extend and improve it.">
 <link rel="canonical" href="https://vista-forge.github.io/">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://vista-forge.github.io/">
-<meta property="og:title" content="VistA Forge — Hardened. Industry-standardized. AI-integrated. The VistA system, re-engineered.">
-<meta property="og:description" content="VistA — the VA's healthcare information system operating 1,200 hospitals and clinics nationwide for over 40 years — has been comprehensively re-engineered for AI-integrated development and modernization: a system an AI agent can read, change, test, and ship, on rails that prove every change installs, works, and can be taken back out.">
+<meta property="og:title" content="VistA Forge: AI re-engineering the VistA system">
+<meta property="og:description" content="Hardened. Industry-standardized. AI-integrated. Automated tests, command-line tools, libraries and searchable references that developers and AI agents use to maintain, extend and improve VistA.">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
@@ -48,27 +48,38 @@ document.documentElement.className += " js";
         <div class="menu__panel" id="menu-architecture">
           <div class="menu__cols">
             <div class="menu__col">
-              <p class="menu__head">The three claims</p>
+              <p class="menu__head">On this page</p>
+              <a class="menu__item" href="#/architecture/vista">
+                <span class="menu__name">Why VistA</span>
+                <span class="menu__desc">Developed in M on an M application database, the same as Epic, and built around veterans.</span>
+              </a>
               <a class="menu__item" href="#/architecture/hardened">
                 <span class="menu__name">Hardened</span>
-                <span class="menu__desc">The quality bar — CI on every push, test-first as a rule, coverage floors, provable reversibility.</span>
+                <span class="menu__desc">Tests first, automatic checks before every push, and reversible installation.</span>
               </a>
               <a class="menu__item" href="#/architecture/standardized">
-                <span class="menu__name">Standardized</span>
-                <span class="menu__desc">The tools every other language takes for granted, on M: format, lint, language server, tests, packages.</span>
+                <span class="menu__name">Industry-standardized</span>
+                <span class="menu__desc">The tools other languages take for granted, for M: format, lint, language server, tests, packages.</span>
               </a>
               <a class="menu__item" href="#/architecture/ai-integrated">
                 <span class="menu__name">AI-integrated</span>
-                <span class="menu__desc">Every surface an agent needs is a generated, gated artifact — not prose it has to infer.</span>
+                <span class="menu__desc">Commands that describe themselves, and the same checks for people and AI.</span>
+              </a>
+              <a class="menu__item" href="#/architecture/evidence">
+                <span class="menu__name">Evidence today</span>
+                <span class="menu__desc">Test results on two live demonstration systems, one on each database engine.</span>
               </a>
             </div>
             <div class="menu__col menu__col--thin">
-              <p class="menu__head">Technical reference</p>
-              <a class="menu__link" href="#/architecture/technical">Open the reference</a>
+              <p class="menu__head">In depth</p>
+              <a class="menu__item" href="#/architecture/technical">
+                <span class="menu__name">Technical reference</span>
+                <span class="menu__desc">The numbers, the tools, the stack and the design rules.</span>
+              </a>
               <a class="menu__link" href="#/architecture/numbers">By the numbers</a>
-              <a class="menu__link" href="#/architecture/tools">What a developer gets</a>
-              <a class="menu__link" href="#/architecture/stack">The stack, layer by layer</a>
-              <a class="menu__link" href="#/architecture/architecture">Why registries</a>
+              <a class="menu__link" href="#/architecture/tools">What is here, by task</a>
+              <a class="menu__link" href="#/architecture/stack">The stack at a glance</a>
+              <a class="menu__link" href="#/architecture/architecture">Architecture</a>
               <a class="menu__link" href="#/architecture/principles">Design principles</a>
             </div>
           </div>
@@ -82,21 +93,21 @@ document.documentElement.className += " js";
         <div class="menu__panel" id="menu-explore">
           <div class="menu__cols">
             <div class="menu__col">
-              <p class="menu__head">Live from a demonstration instance</p>
+              <p class="menu__head">From a demonstration system</p>
               <a class="menu__item" href="#/explore/vdb-explorer">
                 <span class="menu__name">VistA Explorer</span>
-                <span class="menu__desc">Everything one instance actually stores — the data files and fields, where each value is kept, how the files point at one another, and the menus and calls on top.</span>
+                <span class="menu__desc">What one VistA system stores, and how it fits together.</span>
               </a>
               <a class="menu__item" href="#/explore/cprs-configuration">
                 <span class="menu__name">CPRS Explorer</span>
-                <span class="menu__desc">How the clinician&#8217;s desktop is set up at one site — settings, orders, note titles, reminders, consults and alerts, and whether each one is reachable.</span>
+                <span class="menu__desc">How the clinician&#8217;s desktop is set up at one site.</span>
               </a>
             </div>
             <div class="menu__col">
               <p class="menu__head">Drawn from CPRS&#8217;s source</p>
               <a class="menu__item" href="#/explore/cprs-web-mock">
                 <span class="menu__name">CPRS Web Mock</span>
-                <span class="menu__desc">CPRS&#8217;s own screens, control for control — the main window, its ten chart tabs and the windows behind them, opened layer by layer.</span>
+                <span class="menu__desc">CPRS&#8217;s own screens, drawn from its source code.</span>
               </a>
             </div>
           </div>
@@ -110,23 +121,22 @@ document.documentElement.className += " js";
         <div class="menu__panel menu__panel--one" id="menu-docs">
           <div class="menu__cols">
             <!-- Two entries, nothing else, with plain generic names (operator, 2026-11-08): the
-                 reference's stack map, and VistA Docs' orientation page. The reference's six books
+                 reference's stack map, and VistA Docs' orientation page. The reference's books
                  are reached from its own map and sidebar; their #/docs/forge-reference/<book>
                  routes stay. -->
             <div class="menu__col">
               <a class="menu__item" href="#/docs/forge-reference">
                 <span class="menu__name">VistA Forge Docs</span>
-                <span class="menu__desc">A visual navigator to the documentation: the whole stack in one picture, from you and your AI assistant down to the M engine. Every part opens its chapter.</span>
+                <span class="menu__desc">How to use the tools: commands, libraries, editor plugins.</span>
               </a>
               <!-- VistA's own documentation: this site's /vdocs-library/ orientation page, titled
                    VistA Documentation, which opens the Library and the Inventory, served live by
                    vdocs-web from the project's host (VL-D1, VL-D2:
-                   docs/proposals-by-status/completed/vista-documentation-library/). The source catalog is named once,
-                   then called the catalog. The figures are hand-written, measured from the
+                   docs/proposals-by-status/completed/vista-documentation-library/). The figures are hand-written, measured from the
                    published index 2026-11-08. -->
               <a class="menu__item" href="#/docs/vdocs">
                 <span class="menu__name">VistA Docs</span>
-                <span class="menu__desc">VistA's own documentation, sourced from the VA Software Document Library (VDL). An inventory of all 9,080 files in the catalog, across 197 applications, and full-text search over 615 current manuals in 9 domains.</span>
+                <span class="menu__desc">VA&#8217;s own manuals, searchable: 615 current manuals, 109 applications, 9 domains.</span>
               </a>
             </div>
           </div>
@@ -156,53 +166,96 @@ document.documentElement.className += " js";
 
 <main id="main" tabindex="-1">
 
-<!-- ══════════════ hero ══════════════ -->
-<section class="hero">
+<!-- ══════════════ hero ══════════════
+     Hand-written and ungated. Where the figures come from: 99.62% is a count by
+     line, 27 December 2026, of the hand-written routines that VA's public
+     release (foia) and the WorldVistA demonstration system (vehu) both hold:
+     12,326 of 3,256,046 lines differ, leaving out generated routines, header
+     lines and edits made for public release. 130 is VA's own published count of its
+     VistA systems. 197 applications is VA's
+     document library, counted from the VistA Docs index. -->
+<section class="hero" id="vista">
   <div class="wrap">
     <h1>VistA <span class="forge">Forge</span></h1>
-    <p class="hero__tag">Hardened. Industry-standardized. AI-integrated.<br>The VistA system, re-engineered.</p>
+    <p class="hero__tag">Hardened. Industry-standardized. AI-integrated.<br>The VistA system re-engineered.</p>
 
+    <h2 class="hero__h">What is VistA today?</h2>
+    <p class="hero__lead hero__lead--first"><strong>A single integrated cloud-based veteran healthcare delivery platform.</strong></p>
     <p class="hero__lead">
-      <strong>VistA is the US Department of Veterans Affairs’ nationwide health record</strong> —
-      the software running over 1,200 hospitals and clinics, continuously, for more than forty
-      years. It holds <strong>over 400 million patient-years</strong> of veteran- and VA-specific
-      data, institutional knowledge and clinical workflow. That is irreplaceable: it cannot be
-      bought, and it cannot be rebuilt.
+      VistA is the health record and administrative system that the US Department of Veterans
+      Affairs built for its own hospitals. It runs at every VA medical center. Its
+      <strong>130 systems</strong> share a common core, made nearly identical by VA&#8217;s VistA
+      standardization program. In our own line-by-line comparison of two VistA systems,
+      <strong>99.62%</strong> of the hand-written code they share is the same. In 2024, VA
+      <a href="https://veteransengineering.net/veterans-engineering-part-of-largest-ehr-migration-in-history/">completed the move</a>
+      of all 130 VistA systems to the VA Enterprise Cloud, a
+      <a href="https://department.va.gov/privacy/wp-content/uploads/sites/5/2026/04/FY26VistAAdaptiveMaintenanceVAMPIA.pdf">FedRAMP High, HIPAA-compliant environment</a>
+      on Amazon Web Services.
     </p>
 
-    <p class="hero__lead hero__lead--punch">
-      <strong>VistA Forge lets it move at AI speed.</strong> The system stays exactly where it
-      is. What changes is how quickly, and how safely, it can be improved.
-    </p>
+    <div class="hero__cols">
+      <div>
+        <h2 class="hero__h">The same foundations as Epic</h2>
+        <p>
+          Both <a href="https://en.wikipedia.org/wiki/VistA">VistA</a> and
+          <a href="https://en.wikipedia.org/wiki/Epic_Systems">Epic</a> were developed in the late
+          1970s, both run on the same M technology and database, and today both run on the same
+          InterSystems IRIS platform (<a href="https://www.intersystems.com/futureva/">VistA</a>,
+          <a href="https://www.intersystems.com/news/intersystems-iris-data-platform-adopted-by-epic-for-its-new-generation-of-high-performance-scalability-and-architecture-flexibility/">Epic</a>).
+        </p>
+      </div>
+      <div>
+        <h2 class="hero__h">Built by VA, for veteran care</h2>
+        <p>
+          <a href="https://www.va.gov/vdl/">VA&#8217;s document library</a> lists 197 VistA
+          applications. About half are clinical, such as pharmacy, laboratory and clinical notes;
+          the rest cover finance, supply, personnel and the infrastructure beneath them all.
+          Together they carry what is specific to VA&#8217;s mission, including veterans&#8217;
+          eligibility, service connection, and compensation and pension examinations: decades of
+          institutional knowledge in working code, ready to be extended.
+        </p>
+      </div>
+      <div>
+        <h2 class="hero__h">What VistA Forge adds</h2>
+        <p>
+          VistA Forge builds on VistA as it stands. Existing code stays in place, and a modern
+          engineering layer goes beside it: automated tests, command-line tools, libraries and
+          searchable references. Developers and AI agents use the same layer to maintain, extend
+          and improve VistA.
+        </p>
+      </div>
+    </div>
+
+    <p class="hero__go"><a class="btn btn--primary" href="https://github.com/vista-forge/toolkit-releases">Download the toolkit for Linux, Mac or Windows</a></p>
   </div>
 </section>
 
 <!-- ══════════════ the three claims, stated ══════════════ -->
 <section class="section" id="why">
   <div class="wrap">
-    <p class="section__kicker">The whole of it, in three words</p>
+    <p class="section__kicker">The three claims</p>
     <h2>Hardened. Industry-standardized. AI-integrated.</h2>
     <p class="section__intro">
-      Each word names something VistA can now do that it could not before:
-      <strong>change quickly and safely</strong> ·
-      <strong>be worked on with ordinary, current technology</strong> ·
-      <strong>have an AI take on work that used to need an expert</strong>.
+      Each word names something VistA Forge makes possible:
+      <strong>changing VistA safely</strong>,
+      <strong>working on it with current tools</strong>, and
+      <strong>bringing AI into the work</strong> under the same engineering standards.
     </p>
     <div class="triad">
       <a class="triad__card triad__card--v" href="#/architecture/hardened">
         <span class="triad__word">Hardened</span>
-        <span class="triad__q">Enabling safe, rapid, reversible change</span>
-        <span class="triad__a">Every change is proven and can be taken straight back out, so the system evolves continuously instead of standing still.</span>
+        <span class="triad__q">Safe, tested, reversible change</span>
+        <span class="triad__a">Every change is tested before it is accepted, and the VistA package is proven to install and remove cleanly.</span>
       </a>
       <a class="triad__card triad__card--fm" href="#/architecture/standardized">
         <span class="triad__word">Industry-standardized</span>
-        <span class="triad__q">Enabling modern, mainstream technology</span>
-        <span class="triad__a">VistA’s expertise is written down as tested code, so current tools and current developers can do the work — with VistA running underneath, untouched.</span>
+        <span class="triad__q">Current tools for a proven language</span>
+        <span class="triad__a">The formatting, checking, testing and packaging that developers expect in any modern language, for M.</span>
       </a>
       <a class="triad__card triad__card--cyan" href="#/architecture/ai-integrated">
         <span class="triad__word">AI-integrated</span>
-        <span class="triad__q">Enabling AI to do work that needed an expert</span>
-        <span class="triad__a">An AI works the same commands and clears the same checks, so its work arrives with the same evidence a person’s does.</span>
+        <span class="triad__q">The same checks for people and AI</span>
+        <span class="triad__a">An AI uses the same commands and passes the same checks, so its work arrives with the same evidence.</span>
       </a>
     </div>
   </div>
@@ -212,23 +265,19 @@ document.documentElement.className += " js";
 <section class="section" id="hardened">
   <div class="wrap">
     <p class="section__kicker">Claim one</p>
-    <h2>Hardened — enabling safe, reliable, rapid development and innovation</h2>
+    <h2>Hardened: safe, tested, reversible change</h2>
 
     <p class="lede">
-      Proving every change is what buys the speed. Each one is fully tested and can be taken
-      straight back out, so VistA can be improved continuously — week by week, at the pace the care
-      it supports actually changes. <strong>Rigour here is what makes rapid change possible: safe,
-      tested, rapid, reversible.</strong> A system that can be changed with confidence is a system
-      that keeps up.
+      A system that hospitals depend on should change in small steps, each one tested and each one
+      reversible. <strong>VistA Forge builds those steps into the tools.</strong>
     </p>
 
     <figure class="fig">
-      <figcaption class="fig__cap">How a change actually moves — and where the speed comes from</figcaption>
+      <figcaption class="fig__cap">How a change moves</figcaption>
       <div class="figrow">
         <svg class="figrow__svg" viewBox="0 0 340 88"
              fill="none" stroke="currentColor" role="img"
-             fill="none" stroke="currentColor"
-             aria-label="A four-step process running left to right — decide, build and test repeatedly, prove it on a real system, then deliver or undo — with the second step looping back on itself.">
+             aria-label="A four-step process running left to right: decide, build and test repeatedly, prove it on a working VistA, then take it back out. The second step loops back on itself.">
           <!-- left to right, the way the work actually moves -->
           <g class="rad__node">
             <rect x="32" y="34" width="56" height="44" rx="10"/><text x="60" y="63" fill="currentColor" stroke="none">1</text>
@@ -249,56 +298,44 @@ document.documentElement.className += " js";
           <li class="figrow__item">
             <span class="figrow__num">1</span>
             <span class="figrow__name">Decide what to change</span>
-            <span class="figrow__d">And write the check that would catch the mistake before the work starts — proving first that it really does catch it. A check proved to fire is one you can rely on for the life of the system.</span>
+            <span class="figrow__d">Write the test first, and watch it fail. A test that has been seen to fail is one you can trust.</span>
           </li>
           <li class="figrow__item">
             <span class="figrow__num">2</span>
-            <span class="figrow__name">Build and test, over and over</span>
-            <span class="figrow__d">The loop, and where nearly all the work happens: make a small change, run every check, read the result, go again. Seconds per turn, thousands of checks, on both of the database systems VistA runs on — so a mistake is found by the person who just made it.</span>
+            <span class="figrow__name">Build and test</span>
+            <span class="figrow__d">Make a small change, run the checks, read the result, go again. Feedback goes straight to the developer making the change.</span>
           </li>
           <li class="figrow__item">
             <span class="figrow__num">3</span>
-            <span class="figrow__name">Prove it on a real system</span>
-            <span class="figrow__d">Not a simulation and not a slice: the change is put into two complete, working VistA systems and used there.</span>
+            <span class="figrow__name">Prove it on a working VistA</span>
+            <span class="figrow__d">Code that runs on VistA is installed and tested on two live demonstration systems, one on each database engine. Both hold fictitious patients only.</span>
           </li>
           <li class="figrow__item">
             <span class="figrow__num">4</span>
-            <span class="figrow__name">Deliver it, and keep the power to undo it</span>
-            <span class="figrow__d">And prove the system is left exactly as it was, every time — because a change you can undo is a change you can safely make.</span>
+            <span class="figrow__name">Take it back out</span>
+            <span class="figrow__d">That code is then removed, and the system is compared with how it was before.</span>
           </li>
         </ol>
       </div>
-      <p class="fig__note fig__note--stop">
-        <strong>Passing all four is what earns a change its place</strong> — and because they run
-        automatically, in seconds, passing them is quick. Nobody has to slow down to be careful,
-        because the care is built in.
-      </p>
     </figure>
 
     <div class="worth">
       <div class="worth__col">
         <h3>What it is</h3>
-        <p>A pre-flight checklist for software — and, like a pre-flight checklist, it exists so
-        the thing can fly often, not so it stays on the ground. A fixed routine every change goes
-        through, in the same order, whoever made it and however small it is.</p>
+        <p>A fixed routine for changing VistA Forge, the same whoever makes the change and however small it is.</p>
       </div>
       <div class="worth__col">
         <h3>How it works</h3>
-        <p>The checks are built into the tools people work with rather than written down in a
-        policy. That is the whole difference: a rule in a document depends on someone following it
-        under pressure; a rule inside the tool does not. There is no override, and no meeting
-        where an exception gets granted.</p>
+        <p>The checks are built into the tools. They run on the developer&#8217;s own machine before every
+        push, and again every night. Any exception is recorded in the code with its reason, so it stays
+        open to review.</p>
       </div>
       <div class="worth__col">
         <h3>What it is worth</h3>
         <ul class="worth__list">
-          <li><strong>The system can evolve — safely, quickly, and reversibly.</strong> That is
-          what all of it is for. The proof is not overhead; it is what makes frequent change
-          possible at all.</li>
-          <li>Improvements can land in weeks rather than waiting years for a moment when everyone
-          feels brave enough.</li>
-          <li>Mistakes are caught on a developer's machine, in seconds, where they cost minutes.</li>
-          <li>Anything can be taken back out completely, and you can show that it was.</li>
+          <li>Improvements can be delivered in small, frequent, well-understood steps.</li>
+          <li>Defects are caught early, on the developer&#8217;s own machine, where they are easiest to fix.</li>
+          <li>An installed change can be removed, and a comparison verifies the return to the starting state.</li>
         </ul>
       </div>
     </div>
@@ -309,22 +346,20 @@ document.documentElement.className += " js";
 <section class="section" id="standardized">
   <div class="wrap">
     <p class="section__kicker">Claim two</p>
-    <h2>Industry-standardized — enabling modern, mainstream technology on VistA</h2>
+    <h2>Industry-standardized: current tools for a proven language</h2>
 
     <p class="lede">
-      VistA’s hard-won expertise is now written down as working, tested code. That opens the work
-      to ordinary, current technology and to developers who have never seen VistA —
-      <strong>the knowledge is used by reading it, rather than by having spent years acquiring
-      it.</strong> It also means the expertise is captured and kept: written down and tested, it
-      outlives the people who worked it out.
+      VistA is developed in M and runs on an M application database, the same as Epic. M is proven
+      at the scale of national health care. <strong>VistA Forge gives it the tools that developers
+      of other languages take for granted.</strong>
     </p>
 
     <figure class="fig">
-      <figcaption class="fig__cap">The line between the knowledge you need and the knowledge you don't</figcaption>
+      <figcaption class="fig__cap">Three layers</figcaption>
       <div class="figrow">
         <svg class="figrow__svg" viewBox="0 0 340 184"
              fill="none" stroke="currentColor" role="img"
-             aria-label="Three stacked layers: the tools people already know on top, an industry standardization layer in the middle, and VistA unchanged at the bottom.">
+             aria-label="Three stacked layers: the tools people already know on top, VistA Forge in the middle, and VistA at the bottom.">
           <g class="stack__slab stack__slab--top">
             <rect x="40" y="8" width="260" height="48" rx="12"/>
             <g class="stack__ico" transform="translate(58 25)">
@@ -337,7 +372,7 @@ document.documentElement.className += " js";
             <g class="stack__ico" transform="translate(58 83)">
               <path d="M0 4h20M0 12h20"/>
             </g>
-            <text x="94" y="95" class="stack__t" fill="currentColor" stroke="none">Industry standardization</text>
+            <text x="94" y="95" class="stack__t" fill="currentColor" stroke="none">VistA Forge</text>
           </g>
           <g class="stack__slab stack__slab--base">
             <rect x="40" y="124" width="260" height="48" rx="12"/>
@@ -351,51 +386,41 @@ document.documentElement.className += " js";
           <li class="figrow__item">
             <svg class="ico ico--top" viewBox="0 0 20 20" aria-hidden="true"><rect x="0" y="0" width="20" height="16" rx="3"/><path d="M0 5.5h20"/></svg>
             <span class="figrow__name">The tools people already know</span>
-            <span class="figrow__d">Ordinary, current technology — the same tools, formats and habits any developer already uses. Nothing at this level is peculiar to VistA, which is the whole point.</span>
+            <span class="figrow__d">VS Code, Git, automated tests, coverage reports, JSON and a command line.</span>
           </li>
           <li class="figrow__item">
             <svg class="ico ico--mid" viewBox="0 0 20 20" aria-hidden="true"><path d="M0 4h20M0 12h20"/></svg>
-            <span class="figrow__name">Industry standardization</span>
-            <span class="figrow__d">VistA’s hard-won expertise, written down as working code with tests behind it, under names that say what they do. This is the layer that did not exist before.</span>
+            <span class="figrow__name">VistA Forge</span>
+            <span class="figrow__d">Plain-named commands that build, install, check and query VistA, and a tested library of common functions for M.</span>
           </li>
           <li class="figrow__item">
             <svg class="ico ico--base" viewBox="0 0 20 20" aria-hidden="true"><ellipse cx="10" cy="4" rx="10" ry="3.4"/><path d="M0 4v10c0 1.9 4.5 3.4 10 3.4s10-1.5 10-3.4V4"/></svg>
             <span class="figrow__name">VistA</span>
-            <span class="figrow__d">Running exactly as it does today — untouched, and not queued up to be replaced. The knowledge about it moved; it did not.</span>
+            <span class="figrow__d">Its existing code stays in place. The commands work through its own infrastructure: Kernel, FileMan and the RPC Broker.</span>
           </li>
         </ul>
       </div>
-      <p class="fig__note">
-        <strong>VistA at the bottom is running exactly as it does today, untouched.</strong>
-        <span class="shift"><span class="shift__from">years of apprenticeship</span>
-        <span class="shift__arrow" aria-hidden="true">→</span>
-        <span class="shift__to">looking it up</span></span>
-        — the same change that lets an AI agent be useful here lets a new hire be useful here.
-      </p>
     </figure>
 
     <div class="worth">
       <div class="worth__col">
         <h3>What it is</h3>
-        <p>Everything the old hands knew, written down as working code with tests behind it, under
-        names that say what they do. The knowledge is still there — it is just no longer something
-        you have to have lived through to use.</p>
+        <p>The infrastructure knowledge a developer needs most often, written down as commands and code
+        with tests behind them, under names that say what they do.</p>
       </div>
       <div class="worth__col">
         <h3>How it works</h3>
-        <p>Each hard-won piece of know-how became one named, documented, tested thing that anyone
-        can use. The person using it does not need to know what it touches inside VistA, or what
-        the VA happens to call it. The expertise did not go away; it stopped being a
-        prerequisite.</p>
+        <p>Installing a package, reading a file&#8217;s structure or calling a remote procedure each takes
+        one documented command. New developers can start with the command and learn VistA&#8217;s
+        conventions as they go. Experts in pharmacy, laboratory and other domains gain modern tools for
+        applying what they know.</p>
       </div>
       <div class="worth__col">
         <h3>What it is worth</h3>
         <ul class="worth__list">
-          <li><strong>The expertise is captured and kept.</strong> Written down and tested, it
-          outlives the people who worked it out.</li>
-          <li>You hire from the ordinary job market, on ordinary current skills.</li>
-          <li>Someone new is useful in days.</li>
-          <li>VistA keeps running as it is — improvement without migration.</li>
+          <li>Know-how is captured in tested code and searchable manuals, ready for the next generation of developers.</li>
+          <li>A developer who knows modern tools has a familiar place to start.</li>
+          <li>VistA can be modernized in place, one tested change at a time.</li>
         </ul>
       </div>
     </div>
@@ -406,27 +431,26 @@ document.documentElement.className += " js";
 <section class="section" id="ai-integrated">
   <div class="wrap">
     <p class="section__kicker">Claim three</p>
-    <h2>AI-integrated — enabling AI to do the work that only people could do</h2>
+    <h2>AI-integrated: the same checks for people and AI</h2>
 
     <p class="lede">
-      An AI works through exactly the same steps a person does and clears exactly the same checks,
-      so its work arrives with the same evidence attached. <strong>That is what lets an AI take on
-      work which, until now, only an experienced person could safely do</strong> — and lets you
-      accept the result on the evidence rather than on trust.
+      AI can now write code quickly. <strong>VistA Forge gives it an engineering process to work
+      within:</strong> the same steps and the same checks as a person, with test evidence behind
+      every change.
     </p>
 
     <figure class="fig">
-      <figcaption class="fig__cap">One way in, and the same checks, whoever is working</figcaption>
+      <figcaption class="fig__cap">How it fits together</figcaption>
       <div class="figrow">
         <svg class="figrow__svg" viewBox="0 0 340 230"
              fill="none" stroke="currentColor" role="img"
-             aria-label="A human and an AI both enter one way in, pass the same checks, and reach VistA.">
+             aria-label="A person and an AI both use one set of commands, pass the same checks, and reach VistA.">
           <g class="stack__slab stack__slab--top">
             <rect x="40" y="6" width="125" height="46" rx="12"/>
             <g class="stack__ico" transform="translate(58 22)">
               <circle cx="10" cy="5.5" r="3.6"/><path d="M3 17c0-3.6 3.1-5.6 7-5.6s7 2 7 5.6"/>
             </g>
-            <text x="94" y="34" class="stack__t" fill="currentColor" stroke="none">A human</text>
+            <text x="94" y="34" class="stack__t" fill="currentColor" stroke="none">A person</text>
           </g>
           <g class="stack__slab stack__slab--top">
             <rect x="175" y="6" width="125" height="46" rx="12"/>
@@ -444,7 +468,7 @@ document.documentElement.className += " js";
             <g class="stack__ico" transform="translate(58 83)">
               <rect x="0" y="1" width="20" height="18" rx="3"/><path d="M4.5 8 7.5 10.5 4.5 13M11 13.5h5"/>
             </g>
-            <text x="94" y="95" class="stack__t" fill="currentColor" stroke="none">One way in</text>
+            <text x="94" y="95" class="stack__t" fill="currentColor" stroke="none">One set of commands</text>
           </g>
           <g class="stack__slab stack__slab--gate">
             <rect x="40" y="124" width="260" height="48" rx="12"/>
@@ -464,471 +488,291 @@ document.documentElement.className += " js";
         <ul class="figrow__legend">
           <li class="figrow__item">
             <svg class="ico ico--top" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="5.5" r="3.6"/><path d="M3 17c0-3.6 3.1-5.6 7-5.6s7 2 7 5.6"/></svg>
-            <span class="figrow__name">A human, or an AI</span>
-            <span class="figrow__d">Both start in the same place. Neither is given a private entrance, and neither is trusted more than the other.</span>
+            <span class="figrow__name">A person or an AI</span>
+            <span class="figrow__d">Both start in the same place, with the same tools.</span>
           </li>
           <li class="figrow__item">
             <svg class="ico ico--surface" viewBox="0 0 20 20" aria-hidden="true"><rect x="0" y="1" width="20" height="18" rx="3"/><path d="M4.5 8 7.5 10.5 4.5 13M11 13.5h5"/></svg>
-            <span class="figrow__name">One way in</span>
-            <span class="figrow__d">The same commands, in the same shape, whoever is typing them — and they explain themselves, so an AI can find out what is possible instead of guessing at it.</span>
+            <span class="figrow__name">One set of commands</span>
+            <span class="figrow__d">The commands describe themselves, so an AI can look up exactly what is available.</span>
           </li>
           <li class="figrow__item">
             <svg class="ico ico--gate" viewBox="0 0 20 20" aria-hidden="true"><rect x="0" y="1" width="20" height="18" rx="3"/><path d="M0 7h20M8 7v12"/></svg>
             <span class="figrow__name">The same checks</span>
-            <span class="figrow__d">The four steps from the first claim, applied to an AI exactly as they are to a person — automatically, so nobody has to remember to apply them.</span>
+            <span class="figrow__d">The four steps of the first claim apply to both.</span>
           </li>
           <li class="figrow__item">
             <svg class="ico ico--base" viewBox="0 0 20 20" aria-hidden="true"><ellipse cx="10" cy="4" rx="10" ry="3.4"/><path d="M0 4v10c0 1.9 4.5 3.4 10 3.4s10-1.5 10-3.4V4"/></svg>
             <span class="figrow__name">VistA</span>
-            <span class="figrow__d">Reached only through those checks — by either of them, on the same terms.</span>
+            <span class="figrow__d">Both reach it through those same commands.</span>
           </li>
         </ul>
       </div>
       <p class="fig__note">
-        And it works from sources it has to cite, so
-        <strong>&#8220;that is not recorded anywhere&#8221; is an answer it can give</strong> —
-        which means it does not have to guess, and you can check where anything came from.
+        The AI also works from sources it can cite: VA&#8217;s own manuals, searchable section by
+        section, so a reviewer can trace an answer back to its source.
       </p>
     </figure>
 
     <div class="worth">
       <div class="worth__col">
         <h3>What it is</h3>
-        <p>A system built so that an AI is simply another user of it — not bolted on afterwards,
-        and not given a private entrance of its own.</p>
+        <p>A set of tools designed from the start for an AI to use beside a person.</p>
       </div>
       <div class="worth__col">
         <h3>How it works</h3>
-        <p>What the AI reads about the system is produced from the system itself, so it stays true as the
-        system changes. And because the checks live inside the tools rather than in a
-        policy, they apply to the AI without anyone having to arrange it.</p>
+        <p>The command reference an AI reads is generated from the commands themselves, so the two stay in
+        step. The checks sit inside the tools, so they apply whoever is working.</p>
       </div>
       <div class="worth__col">
         <h3>What it is worth</h3>
         <ul class="worth__list">
-          <li><strong>The small improvements become practical.</strong> The long tail of work that,
-          on its own, could never justify a project.</li>
-          <li>The work arrives with the same evidence a person's does, so it can be accepted on the
-          same terms rather than on trust.</li>
-          <li>Nothing about the safety of the system changes because of who — or what — did the
-          work.</li>
+          <li>Developers gain capacity: an AI can take on well-defined improvements under their direction.</li>
+          <li>An AI&#8217;s work arrives with test results that a person can review.</li>
+          <li>People stay in charge. The checks prepare each change for clinical and expert review.</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
+<!-- ══════════════ evidence today ══════════════
+     From the Saturday run of 26 December 2026: the VistA package (VSL*1.0*122)
+     installed, tested, removed and compared on the two live demonstration
+     systems. Change the date and both counts together. -->
+<section class="section" id="evidence">
+  <div class="wrap">
+    <p class="section__kicker">Evidence today</p>
+    <h2>Verified on both database engines</h2>
+    <p class="lede">
+      <strong>On 26 December 2026, VistA Forge&#8217;s own VistA package was installed on two live
+      demonstration VistA systems, tested, and removed.</strong> All 32 test suites passed on both.
+      After removal, both systems matched their starting state. Both hold fictitious patients only.
+    </p>
+    <div class="stats stats--three">
+      <div class="stat">
+        <div class="stat__num">7,052</div>
+        <div class="stat__label">checks passed on YottaDB</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num">6,993</div>
+        <div class="stat__label">checks passed on InterSystems IRIS</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num">32</div>
+        <div class="stat__label">test suites, all passed on both systems</div>
+      </div>
+    </div>
+    <p class="section__intro section__intro--last">
+      The tools can be downloaded today for Linux, Mac and Windows, with checksums, from
+      <a href="https://github.com/vista-forge/toolkit-releases">toolkit-releases</a>. Source code is available on request.
+    </p>
+  </div>
+</section>
+
 <!-- ══════════════ technical reference (folded; the whole of the depth) ══════════════
      Everything below is for a reader who wants the mechanism and the
      measurements. It is one fold, shut by default: the three claims above are
-     the page, and this is the appendix. -->
+     the page, and this is the appendix.
+     Where the numbers come from, 27 December 2026: 33 core suites is the nightly
+     m-stdlib check on the YottaDB test engine; 73 suites is 40 tracked *TST.m files
+     in m-stdlib and 33 in v-stdlib, and their test cases are the test labels in
+     them; 7,730 Go test functions are the "func Test" lines in the tracked
+     *_test.go files of the repositories marked release in workspace/repos.txt;
+     94.3% is m-stdlib's saved core coverage (27-28 November); the minimums are the
+     coverage targets in the two libraries' Makefiles; 34 and 19 modules are
+     m-stdlib/src/STD*.m and v-stdlib/src/VSL*.m; 33 repositories were in that
+     night's run; the seven layer checks are those `m arch check` lists. -->
 <section class="section section--fold section--flush" id="technical">
   <div class="wrap">
     <details class="fold">
       <summary class="fold__summary">
-        <span class="fold__kicker">Optional — technical reference</span>
-        <h2 class="fold__title">How it actually works, measured and named.</h2>
+        <span class="fold__kicker">Technical reference</span>
+        <h2 class="fold__title">How it works, measured and named</h2>
         <span class="fold__chev" aria-hidden="true"></span>
       </summary>
       <div class="fold__body">
         <p class="section__intro">
-          The mechanism behind the three claims: why the rigour is what makes it fast, the numbers
-          the gates enforce, the tools a developer uses, the shape of the stack, why it is built on
-          registries, and the design rules the whole thing agrees on.
+          The checks behind the three claims, the numbers, the tools a developer uses, the shape of
+          the stack, and the design rules it follows.
         </p>
 
         <div class="subsection" id="why-fast">
-          <p class="subsection__kicker">The bridge</p>
-          <h3 class="subsection__title">Speed and safety are not a trade-off here — they are the same mechanism.</h3>
+          <p class="subsection__kicker">The checks</p>
+          <h3 class="subsection__title">Evidence makes frequent change affordable</h3>
           <p class="section__intro">
-            What slows a critical system down is not the work. It is <strong>uncertainty</strong>.
-            Every change needs a human to judge whether it is risky, and that judgement is slow,
-            scarce and fallible — so changes are batched up, shipped rarely, and each release is
-            bigger and riskier than the last, which justifies shipping even more rarely. That is
-            the loop a forty-year-old system ends up in, and it is why it stops evolving.
+            Fast, repeatable evidence lets a critical system improve steadily. Automatic checks
+            answer the routine questions about every change, so releases can stay small and frequent,
+            and people can focus their judgment where it matters most.
           </p>
-          <p class="section__intro">
-            Every technology below kills one specific source of uncertainty and replaces it with
-            <strong>evidence a machine produces on demand</strong>. Once uncertainty is cheap,
-            frequent change becomes affordable — and small frequent changes are far safer than big
-            rare ones. Aviation got safer <em>and</em> more frequent at the same time, through
-            checklists, instrumentation, simulators and mandatory procedure. Nobody thinks a
-            pre-flight checklist slows aviation down.
-          </p>
-
+          <div class="table-scroll">
           <table>
-            <caption>What each layer answers, permanently, so nobody has to decide it again</caption>
+            <caption class="visually-hidden">What each layer of checking answers, and how</caption>
             <thead>
-              <tr><th>The layer</th><th>The question it answers</th><th>In one picture</th></tr>
+              <tr><th scope="col">Layer</th><th scope="col">The question it answers</th><th scope="col">How</th></tr>
             </thead>
             <tbody>
-              <tr>
-                <td><strong>Version control</strong></td>
-                <td>What changed, who changed it, and what was it before?</td>
-                <td>Every revision of the blueprints, kept for ever, and you can go back to any of them.</td>
-              </tr>
-              <tr>
-                <td><strong>Test-driven design</strong></td>
-                <td>Does it do what we meant?</td>
-                <td>Fit the smoke alarm before the wiring — and hold a match under it once, to prove it really sounds. An alarm nobody has tested is worse than none, because you trust it.</td>
-              </tr>
-              <tr>
-                <td><strong>Continuous integration</strong></td>
-                <td>Did it break anything else?</td>
-                <td>Every time anyone touches anything, every alarm in the building is tested again — automatically, in seconds, not a sample.</td>
-              </tr>
-              <tr>
-                <td><strong>Static checks</strong></td>
-                <td>Is it self-contradictory?</td>
-                <td>Found by reading the plan, before anything is built.</td>
-              </tr>
-              <tr>
-                <td><strong>Reproducible environments</strong></td>
-                <td>Does it work anywhere but the machine it was written on?</td>
-                <td>Every mechanic works on an identical copy of the actual aircraft, not a drawing of one.</td>
-              </tr>
-              <tr>
-                <td><strong>Install on a live system</strong></td>
-                <td>Does it work on the real thing, not a model of it?</td>
-                <td>Two complete, working VistA systems — and the change is used there, not simulated.</td>
-              </tr>
-              <tr>
-                <td><strong>Provable back-out</strong></td>
-                <td>Can we undo it — provably, not hopefully?</td>
-                <td>Fit the part, run it, remove it, and confirm the aircraft is exactly as you found it — <em>before</em> the part counts as ready.</td>
-              </tr>
-              <tr>
-                <td><strong>Generated documentation</strong></td>
-                <td>Does the manual still match the machine?</td>
-                <td>The manual is printed from the machine itself, so it cannot describe a button that does not exist.</td>
-              </tr>
+              <tr><td><strong>Version control</strong></td><td>What changed, who changed it, and what was it before?</td><td>Every revision is kept, and any of them can be recovered.</td></tr>
+              <tr><td><strong>Test-first development</strong></td><td>Does it do what we meant?</td><td>The test is written first and seen to fail before the code is written.</td></tr>
+              <tr><td><strong>Automatic checks</strong></td><td>Does everything else still work?</td><td>The checks run before every push and again every night.</td></tr>
+              <tr><td><strong>Static checks</strong></td><td>Does the code follow the rules?</td><td>The code is read and checked without being run.</td></tr>
+              <tr><td><strong>Repeatable environments</strong></td><td>Are the results repeatable?</td><td>Test databases are reset before each run.</td></tr>
+              <tr><td><strong>Installation on a live system</strong></td><td>Does it work on a real VistA?</td><td>The package is installed and tested on two live demonstration systems.</td></tr>
+              <tr><td><strong>Removal</strong></td><td>Is it reversible?</td><td>The package is removed, and the system is compared with its starting state.</td></tr>
+              <tr><td><strong>Generated reference</strong></td><td>Does the manual still match the tool?</td><td>The command reference is produced from the commands themselves.</td></tr>
             </tbody>
           </table>
+          </div>
         </div>
 
-<div class="subsection" id="numbers">
-      <p class="subsection__kicker">By the numbers</p>
-      <h3 class="subsection__title">A red anywhere is a hard stop.</h3>
-      <p class="section__intro">
-        Measured from the repos, August 2026. The gating is rigid top to bottom — it blocks the commit,
-        the push, or the release tag. Nothing in the stack ships around a failing gate, and the whole
-        gate runs offline, on your machine, with no cloud service in the loop.
-      </p>
-
-      <div class="stats">
-        <div class="stat">
-          <div class="stat__num">5,400+</div>
-          <div class="stat__label">M assertions across 84 suites and 1,700+ test cases — every suite run on <em>both</em> VistA engines</div>
-        </div>
-        <div class="stat">
-          <div class="stat__num">2,800+</div>
-          <div class="stat__label">Go test functions (1,474 m-layer, 1,033 v-apps), table-driven</div>
-        </div>
-        <div class="stat">
-          <div class="stat__num">34</div>
-          <div class="stat__label">repos, every one carrying an offline <code>make check</code>; 19 layer-bearing repos run the waterline gates</div>
-        </div>
-        <div class="stat">
-          <div class="stat__num">≥85%</div>
-          <div class="stat__label">per-module coverage floor, alongside zero lint findings at <code>--error-on=error</code></div>
-        </div>
-      </div>
-
-      <div class="table-scroll">
-        <table>
-          <caption class="visually-hidden">Hardening surfaces and their measures</caption>
-          <thead>
-            <tr><th scope="col">Hardening surface</th><th scope="col">Measure</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>M unit tests</strong> (MSL + VSL)</td>
-              <td><strong>84 suites · 1,700+ test cases · 5,400+ assertions</strong>, every suite run on <strong>both</strong> VistA engines</td>
-            </tr>
-            <tr>
-              <td><strong>Go unit tests</strong></td>
-              <td><strong>2,800+ test functions</strong> (1,474 m-layer, 1,033 v-apps, 350 in the non-waterline clients), table-driven</td>
-            </tr>
-            <tr>
-              <td><strong>Executable doc examples</strong> (MSL + VSL)</td>
-              <td><strong>61 generated example programs</strong> from <strong>598 <code>@example</code> tags</strong>, run against the <strong>live</strong> VistA engines</td>
-            </tr>
-            <tr>
-              <td><strong>Gate coverage</strong></td>
-              <td><strong>34 repos, every one carrying an offline <code>make check</code></strong>; 19 layer-bearing repos additionally run the waterline gates</td>
-            </tr>
-            <tr>
-              <td><strong>m/f/v waterline checks</strong></td>
-              <td><strong>seven executable checks</strong> (<code>m arch check</code>: dependency direction, no VistA symbols below the line, transport monopoly — abstract-syntax-tree call-expression and script scan, seam pin, run-lock bracketing, engine-busy registration, plain-noun command vocabulary) in every layer-bearing repo, plus an engine-access scan in every M <strong>and</strong> Go gate and a scheduled org-wide meta-gate backstop</td>
-            </tr>
-            <tr>
-              <td><strong>m-engine waterline checks</strong></td>
-              <td>an <strong>executable conformance gate per driver</strong> — a driver binary that can't pass it can't ship</td>
-            </tr>
-            <tr>
-              <td><strong>VSL drift gates</strong></td>
-              <td><strong>26 red gates</strong> in one <code>make gates</code> run — Integration Control Registration, namespace, engine-access, manifest/dispatcher/envelope drift, data ownership, additive-only compat, …</td>
-            </tr>
-            <tr>
-              <td><strong>Hard stops</strong></td>
-              <td>lint <code>--error-on=error</code> zero findings · ≥85% per-module coverage · release only on a byte-clean lifecycle, both engines</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-<div class="subsection" id="tools">
-      <p class="subsection__kicker">What&#8217;s here, by developer task</p>
-      <h3 class="subsection__title">The everyday loop M never had.</h3>
-
-      <div class="cards">
-        <div class="card">
-          <p class="card__task">Write M like any modern language</p>
-          <p>
-            <code>m fmt</code> (a formatter that rewrites the syntax tree, never the text), <code>m lint</code> (query-driven rule
-            engine, with XINDEX/Kernel compatibility profiles), and <code>m lsp</code> (an LSP 3.x
-            language server) all sit on <strong>one parser</strong> — <code>m-parse</code>, which
-            embeds the <a href="https://github.com/vista-forge/tree-sitter-m">tree-sitter-m</a>
-            grammar as WebAssembly and runs it through wazero. Static Go binaries, no C bindings, no C toolchain at
-            runtime.
+        <div class="subsection" id="numbers">
+          <p class="subsection__kicker">By the numbers</p>
+          <h3 class="subsection__title">Measured on 27 December 2026</h3>
+          <p class="section__intro">The tests cover VistA Forge&#8217;s own code.</p>
+          <div class="table-scroll">
+          <table>
+            <caption class="visually-hidden">Measures and results</caption>
+            <thead>
+              <tr><th scope="col">Measure</th><th scope="col">Result</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>VistA package on two live demonstration systems, 26 December</strong></td><td>32 suites passed on each: 7,052 checks on YottaDB, 6,993 on IRIS</td></tr>
+              <tr><td><strong>M library on YottaDB, 27 December</strong></td><td>33 core suites passed, with 3 checks skipped</td></tr>
+              <tr><td><strong>M tests written</strong></td><td>More than 2,700 test cases in 73 suites</td></tr>
+              <tr><td><strong>Tests for the command-line tools</strong></td><td>More than 7,700 Go test functions</td></tr>
+              <tr><td><strong>Line coverage, core M library</strong></td><td>At least 85% across the library; 94.3% when measured in November 2026</td></tr>
+              <tr><td><strong>Line coverage, other modules</strong></td><td>Published minimums: 60% for modules that use outside libraries, 80% for VistA modules tested without a VistA</td></tr>
+              <tr><td><strong>Repositories checked every night</strong></td><td>More than 30</td></tr>
+            </tbody>
+          </table>
+          </div>
+          <p class="section__intro section__intro--after">
+            Every repository has one command that runs its checks, <code>make check</code>. It runs
+            entirely on the developer&#8217;s own machine.
           </p>
         </div>
 
-        <div class="card">
-          <p class="card__task">Test against a real engine, with coverage</p>
-          <p>
-            <code>m test</code> runs <code>*TST.m</code> suites on a live YottaDB or IRIS engine via
-            <code>^STDASSERT</code>, with machine-readable results; <code>m coverage</code> produces
-            standard LCOV coverage reports with per-module coverage gates. Every library in the org is built test-first and
-            gated on both engines.
-          </p>
+        <div class="subsection" id="tools">
+          <p class="subsection__kicker">The tools</p>
+          <h3 class="subsection__title">What is here, by developer task</h3>
+          <div class="cards">
+            <div class="card">
+              <p class="card__task">Write M like any modern language</p>
+              <p><code>m fmt</code> formats code from its syntax tree. <code>m lint</code> checks it against rules, including profiles for VA&#8217;s own conventions. <code>m lsp</code> is a language server for editors. All three share one parser and ship as a single program with nothing else to install.</p>
+            </div>
+            <div class="card">
+              <p class="card__task">Test against a real database engine, with coverage</p>
+              <p><code>m test</code> runs test suites on YottaDB or IRIS and reports results a machine can read. <code>m coverage</code> produces standard LCOV coverage reports.</p>
+            </div>
+            <div class="card">
+              <p class="card__task">Build on a tested library</p>
+              <p><code>m-stdlib</code> is a library of <strong>34 modules</strong> written in M: data formats (<code>STDJSON</code>, <code>STDXML</code>, <code>STDCSV</code>), regular expressions (<code>STDREGEX</code>), testing (<code>STDASSERT</code>), cryptography (<code>STDCRYPTO</code>) and networking (<code>STDHTTP</code>), plus dates, logging, collections, strings, math and files.</p>
+            </div>
+            <div class="card">
+              <p class="card__task">Treat VistA patches as code</p>
+              <p><code>v pkg</code> gives KIDS, VistA&#8217;s own package and patch format, a full life cycle. It can split a package into a folder of files that Git can compare, put it back together, install it, verify it and remove it.</p>
+            </div>
+            <div class="card">
+              <p class="card__task">Work on VistA with plain-named commands</p>
+              <p><code>v db</code> reads files and their structure, <code>v rpc</code> lists and calls remote procedures, <code>v setup</code> keeps configuration as code, and <code>v system</code> exports and checks a whole system. On the VistA side, 19 small modules (<code>v-stdlib</code>) do the work through Kernel, FileMan and the RPC Broker.</p>
+            </div>
+            <div class="card">
+              <p class="card__task">Run VistA on your own machine</p>
+              <p>The <a href="https://github.com/vista-forge/toolkit-releases">setup guides</a> for Linux, Mac and Windows go from installation to a first application, on a demonstration VistA with fictitious data.</p>
+            </div>
+            <div class="card">
+              <p class="card__task">Work with an AI agent</p>
+              <p>Every command accepts <code>--output json</code> and describes itself on request, so an agent uses the same commands a person does and gets results it can read reliably.</p>
+            </div>
+          </div>
         </div>
 
-        <div class="card">
-          <p class="card__task">Stop hand-rolling utilities — two standard libraries</p>
-          <p>
-            <code>m-stdlib</code> is a pure-M library of <strong>38 <code>STD*</code> modules</strong>:
-            data formats (<code>STDJSON</code>, <code>STDXML</code>, <code>STDCSV</code>,
-            <code>STDREGEX</code>), encoding, testing (<code>STDASSERT</code>, <code>STDMOCK</code>),
-            crypto and auth (<code>STDCRYPTO</code>, <code>STDJWT</code>), networking
-            (<code>STDHTTP</code>, <code>STDS3</code>), plus dates, logging, collections, strings,
-            math, and filesystem. Above the waterline, <code>v-stdlib</code> adds 25
-            <code>VSL*</code> modules — <strong>63 modules</strong> across the two
-            libraries.
-          </p>
+        <div class="subsection" id="stack">
+          <p class="subsection__kicker">The stack at a glance</p>
+          <h3 class="subsection__title">VistA at the core, with a modern engineering layer beside it</h3>
+          <div class="vfm">
+            <div class="vfm__layer vfm__layer--v">
+              <span class="vfm__tag" aria-hidden="true">◆</span>
+              <span class="vfm__name">you + your AI agent</span>
+              <span class="vfm__desc">Where the work happens, with one set of commands for both.</span>
+            </div>
+            <div class="vfm__layer vfm__layer--v">
+              <span class="vfm__tag" aria-hidden="true">›</span>
+              <span class="vfm__name">the command lines</span>
+              <span class="vfm__desc"><strong>m</strong> for the M language and <strong>v</strong> for VistA.</span>
+            </div>
+            <div class="vfm__layer vfm__layer--lib">
+              <span class="vfm__tag" aria-hidden="true">≡</span>
+              <span class="vfm__name">the libraries</span>
+              <span class="vfm__desc"><strong>m-stdlib</strong> for any M code, and <strong>v-stdlib</strong>, which the v commands use on a VistA.</span>
+            </div>
+            <div class="vfm__layer vfm__layer--m">
+              <span class="vfm__tag" aria-hidden="true">▣</span>
+              <span class="vfm__name">VistA</span>
+              <span class="vfm__desc">Kernel, FileMan, KIDS and the RPC Broker, with their existing code in place.</span>
+            </div>
+            <div class="vfm__layer vfm__layer--e">
+              <span class="vfm__tag" aria-hidden="true">∎</span>
+              <span class="vfm__name">the database engine</span>
+              <span class="vfm__desc">YottaDB or InterSystems IRIS.</span>
+            </div>
+          </div>
+          <div class="callout">
+            The tools keep a strict line between what works on any M system and what needs VistA.
+            VistA tools build on the general M layer, and that layer stays usable on any M system.
+            Seven automatic checks keep the line clear.
+          </div>
         </div>
-
-        <div class="card">
-          <p class="card__task">Reach an engine exactly one way</p>
-          <p>
-            <code>m-driver-sdk</code> defines the vendor-neutral driver contract — typed verbs, a
-            structured engine-error model, honest capability documents, and an <strong>executable
-            conformance gate</strong> any driver binary must pass. Everything above the seam reaches
-            an engine only through this contract.
-          </p>
-        </div>
-
-        <div class="card">
-          <p class="card__task">Treat VistA patches as code</p>
-          <p>
-            <code>v-pkg</code> gives <strong>KIDS</strong> — VistA's native package/patch format — a
-            real lifecycle: parse, classify, lint, decompose, assemble, roundtrip, diff, build,
-            install, verify, snapshot, restore, uninstall, attest. Decompose a distribution into a
-            git-diffable component tree and reassemble it byte-identically; install, verify, and
-            cleanly back out against a live engine.
-          </p>
-        </div>
-
-        <div class="card">
-          <p class="card__task">Administer VistA with plain-noun commands</p>
-          <p>
-            The sysadmin platform pairs each engine-side <code>VSL*</code> module with a host-side
-            <code>v &lt;domain&gt;</code> command, <strong>generated — not hand-wired</strong> — from
-            the VSL manifest. Plain nouns a developer can guess: <code>v pkg</code>,
-            <code>v rpc-debug</code>, <code>v rpc-tap</code>. VA product names never appear in a
-            command; a lint gate enforces the plain language.
-          </p>
-        </div>
-
-        <div class="card">
-          <p class="card__task">Run VistA on your own machine</p>
-          <p>
-            <a href="https://github.com/orgs/vista-forge/packages/container/package/vista-iris">vista-iris</a>
-            publishes a multi-arch container of WorldVistA on IRIS for Health Community — the full
-            site build is baked into the image, so it boots already operational: Management Portal and
-            REST, the RPC Broker that serves CPRS (the VA's Computerized Patient Record System), HL7 messaging over its Minimal Lower Layer Protocol, and the IRIS superserver. Fictitious test data only.
-          </p>
-        </div>
-
-        <div class="card">
-          <p class="card__task">Drive it all with an AI agent</p>
-          <p>
-            Every binary shares one command grammar (<code>clikit</code>):
-            <code>--output text|json|auto</code>, a versioned JSON envelope, a deterministic exit-code
-            ladder, and a reflected <code>schema</code> command — so an agent invokes the same gated
-            surface a human uses and gets machine-parseable results.
-          </p>
-        </div>
-      </div>
-    </div>
-
-<div class="subsection" id="stack">
-      <p class="subsection__kicker">The stack at a glance</p>
-      <h3 class="subsection__title">Classic VistA stays put. An industry-standard layer goes on top.</h3>
-      <p class="section__intro">
-        The important line in this stack is not a technical one — it is the line between
-        <strong>the knowledge you need</strong> and <strong>the knowledge you don't</strong>. Below it
-        sits classic VistA: Kernel, FileMan, KIDS, the RPC Broker — four decades of software that
-        works, and that has always demanded deep, arcane, institutional knowledge to touch safely.
-        Above it sits an <strong>industry-standard layer</strong> that covers those internals in
-        ordinary, mainstream technology. Developers and AI agents work at the top layer. The
-        institutional knowledge stays below the line, in code that is tested rather than remembered.
-      </p>
-
-      <div class="vfm">
-        <div class="vfm__layer vfm__layer--v">
-          <span class="vfm__tag">◆</span>
-          <span class="vfm__name">you + your agent</span>
-          <span class="vfm__desc">Where the work happens — a human developer and an AI agent, on one surface.</span>
-        </div>
-
-        <div class="vfm__line">
-          <span class="vfm__arrow" aria-hidden="true">←</span>
-          <span class="vfm__wl">you call the library</span>
-        </div>
-
-        <div class="vfm__layer vfm__layer--lib">
-          <span class="vfm__tag">≡</span>
-          <span class="vfm__name">standard libraries</span>
-          <span class="vfm__desc"><strong>MSL</strong> — JSON, HTTP(S), crypto, and the rest of the ordinary toolkit. <strong>VSL</strong> — VistA in plain nouns. 63 modules, 580 entry points.</span>
-        </div>
-
-        <div class="vfm__line">
-          <span class="vfm__arrow" aria-hidden="true">←</span>
-          <span class="vfm__wl">the library speaks VistA, so you don't have to</span>
-        </div>
-
-        <div class="vfm__layer vfm__layer--m">
-          <span class="vfm__tag">▣</span>
-          <span class="vfm__name">classic VistA</span>
-          <span class="vfm__desc">Kernel · FileMan · KIDS · RPC Broker — 40 years of institutional knowledge, running unchanged.</span>
-        </div>
-
-        <div class="vfm__line">
-          <span class="vfm__arrow" aria-hidden="true">←</span>
-          <span class="vfm__wl">VistA runs on the engine</span>
-        </div>
-
-        <div class="vfm__layer vfm__layer--e">
-          <span class="vfm__tag">∎</span>
-          <span class="vfm__name">M engines</span>
-          <span class="vfm__desc">YottaDB and InterSystems IRIS — the same libraries, identical on both.</span>
-        </div>
-      </div>
-
-      <div class="callout">
-        <strong>Why a library layer changes who can work on VistA.</strong>
-        Every one of those boundaries used to be crossed by knowing things: which global to reach into,
-        which Kernel entry point to call, which side effect to expect. Each is now a documented call
-        with a test behind it. The <strong>M Standard Library (MSL)</strong> makes <strong>M</strong> a
-        peer of other mainstream languages instead of a special case; and the <strong>VistA Standard
-        Library (VSL)</strong> reframes Kernel, KIDS and the
-        remote-procedure-call (RPC) Broker in modern mainstream terms, with a command surface in plain
-        nouns. The learning curve drops from <em>years of institutional apprenticeship</em> to
-        <em>reading an API</em> — which is exactly what lets an AI agent be productive here, and a new
-        human developer too.
-      </div>
-    </div>
 
 <section class="section section--fold" id="architecture">
   <div class="wrap">
     <details class="fold">
       <summary class="fold__summary">
         <span class="fold__kicker">Architecture</span>
-        <h2 class="fold__title">Why registries — VistA&#8217;s failure mode, inverted.</h2>
+        <h2 class="fold__title">Declared, generated, checked</h2>
         <span class="fold__chev" aria-hidden="true"></span>
       </summary>
       <div class="fold__body">
-    <p class="section__intro">
-      Classic VistA integrates by <strong>reaching into other packages' globals</strong>: every
-      application owns its own data <em>and</em> freely reads and writes everyone else's, with the
-      agreements recorded in prose nobody executes, naming policed by human review, and patches
-      installed with no reliable back-out. The result is the coupling archaeology every VistA
-      developer knows. Here the same concerns are <strong>declared, generated, and red-gated</strong>
-      — one discipline, <code>source-tag → generate → registry → red-gate</code>, at every layer.
-    </p>
+        <p class="section__intro">
+          Large systems stay coherent when their agreements can be checked by machine. VistA Forge
+          records each important agreement in a file, and automatic checks keep it in step with the
+          code.
+        </p>
+          <div class="table-scroll">
+          <table>
+            <caption class="visually-hidden">Each agreement, where it is kept and what checks it</caption>
+            <thead>
+              <tr><th scope="col">Agreement</th><th scope="col">Where it is kept</th><th scope="col">What checks it</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Which layer each repository belongs to</strong></td><td><code>ecosystem.json</code></td><td>Seven layer checks</td></tr>
+              <tr><td><strong>How a tool may reach a database engine</strong></td><td>A shared driver contract</td><td>A conformance test for each driver, and a scan for any other route</td></tr>
+              <tr><td><strong>Which operations the VistA modules offer</strong></td><td><code>vsl-manifest.json</code></td><td>Checks that the generated tables match the code</td></tr>
+              <tr><td><strong>Which VistA files a module may touch</strong></td><td>Declarations in the module&#8217;s source</td><td>A scan of the source, with only one module allowed to write to a given file</td></tr>
+              <tr><td><strong>What a release of the VistA package does</strong></td><td>A repeatable KIDS build</td><td>Install, test, remove, and compare with the starting state</td></tr>
+              <tr><td><strong>Which commands exist</strong></td><td><code>v-registry.json</code></td><td>A test of the registry, and a check for plain-language names</td></tr>
+            </tbody>
+          </table>
+          </div>
 
-    <div class="table-scroll">
-      <table>
-        <thead>
-          <tr>
-            <th scope="col">Surface</th>
-            <th scope="col">Registry (generated)</th>
-            <th scope="col">Red gate</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Repo layering</strong></td>
-            <td><code>ecosystem.json</code> — layer per repo</td>
-            <td><code>arch-waterline</code> — seven executable checks in every layer-bearing repo's gate, plus a scheduled bidirectional meta-gate</td>
-          </tr>
-          <tr>
-            <td><strong>Engine access</strong></td>
-            <td>driver capability document + seam contract</td>
-            <td>executable conformance gate per driver; an engine-access scan red-gates any hand-rolled transport</td>
-          </tr>
-          <tr>
-            <td><strong>Admin verbs</strong></td>
-            <td><code>vsl-manifest.json</code> → generated dispatch table + host bindings</td>
-            <td>dispatch/bindings drift gates; the published surface is additive-only against the last release tag</td>
-          </tr>
-          <tr>
-            <td><strong>Data ownership</strong></td>
-            <td>per-module <code>@file &lt;n&gt; &lt;mode&gt;</code> footprints in the manifest</td>
-            <td>source scan vs declared footprint, <strong>single-writer-per-file</strong>, sprawl counters</td>
-          </tr>
-          <tr>
-            <td><strong>Releases</strong></td>
-            <td>deterministic KIDS build spec → <code>dist/VSL.kids</code></td>
-            <td><strong>lifecycle-healthcheck</strong>: install → verify → suites → uninstall → byte-clean baseline diff, both engines. Every mutation lands in a hash-chained attestation ledger.</td>
-          </tr>
-          <tr>
-            <td><strong>Command surface</strong></td>
-            <td><code>v-registry.json</code> — the <code>v</code> umbrella mounts</td>
-            <td>registry golden test + plain-language lint (no VA product names in commands)</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="seam-fig">
-      <div class="seam-fig__top">
-        <div class="n">m-driver-sdk</div>
-        <div class="d">typed verbs — Health · Load · Exec · ReadGlobal · SetGlobal — plus an executable conformance gate</div>
-      </div>
-      <div class="seam-fig__split">
-        <div class="driver">
-          <div class="n">m-ydb</div>
-          <div class="d">local · Docker · SSH transports, plus mupip/dse/gde passthrough</div>
-          <div class="e">YottaDB</div>
+        <div class="seam-fig">
+          <div class="seam-fig__top">
+            <div class="n">m-driver-sdk</div>
+            <div class="d">Two drivers connect the tools to the engines, through one shared contract</div>
+          </div>
+          <div class="seam-fig__split">
+            <div class="driver">
+              <div class="n">m-ydb</div>
+              <div class="d">local, Docker or SSH</div>
+              <div class="e">YottaDB</div>
+            </div>
+            <div class="driver">
+              <div class="n">m-iris</div>
+              <div class="d">web service, Docker or local</div>
+              <div class="e">InterSystems IRIS</div>
+            </div>
+          </div>
         </div>
-        <div class="driver">
-          <div class="n">m-iris</div>
-          <div class="d">Atelier REST · Docker · local transports, plus routine sync/deploy</div>
-          <div class="e">InterSystems IRIS</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="callout">
-      <strong>So no application "owns its own data" in the VistA sense.</strong>
-      A VSL module declares which files it touches and how, exactly one module may write a given
-      file, every mutating verb is audited with host attribution, and a patch that cannot prove
-      byte-clean reversibility cannot become a release. Raw <code>docker exec</code> and
-      direct-mode engine access are denied by tooling, not discouraged by docs.
-    </div>
       </div>
     </details>
   </div>
@@ -939,23 +783,21 @@ document.documentElement.className += " js";
     <details class="fold">
       <summary class="fold__summary">
         <span class="fold__kicker">Design principles</span>
-        <h2 class="fold__title">What the whole stack agrees on.</h2>
+        <h2 class="fold__title">The rules the whole stack follows</h2>
         <span class="fold__chev" aria-hidden="true"></span>
       </summary>
       <div class="fold__body">
-
-    <ul class="principles">
-      <li><strong>Git-canonical source.</strong> M code lives in <code>.m</code> files under version control; the database is the runtime, not the repository.</li>
-      <li><strong>Dual-engine parity.</strong> YottaDB and IRIS are both first-class; the same suites gate both, and engine specifics live only inside the drivers.</li>
-      <li><strong>One seam.</strong> Every tool reaches a live engine through the <code>m-driver-sdk</code> contract — no hand-rolled transports, verified by an executable conformance gate.</li>
-      <li><strong>Gated, not aspirational.</strong> Layer boundaries, seam contracts, registries, build specs, and doc links are generated, drift-gated artifacts checked on every push — not conventions enforced by review.</li>
-      <li><strong>Declared data ownership.</strong> A module states which VistA files it touches and how; a source scan red-gates undeclared access, and exactly one module may write a given file.</li>
-      <li><strong>Reversible by proof.</strong> Engine mutations are audited into a hash-chained attestation ledger, installs capture pre-images, and a release tag can only be cut when a full install → uninstall cycle diffs byte-clean.</li>
-      <li><strong>Static, dependency-free binaries.</strong> <code>CGO_ENABLED=0</code> everywhere; even the M parser runs as WebAssembly.</li>
-      <li><strong>One contract, many surfaces.</strong> A single command grammar and reflected schema mean CLI flags, JSON envelopes, and agent tools never drift.</li>
-      <li><strong>Test-first.</strong> Every module is built test-first with per-module coverage gates; conformance suites run against the test vectors published with the standards themselves.</li>
-      <li><strong>Plain nouns.</strong> A command wraps an insider VistA subsystem in a name a developer can guess — and a lint gate keeps it that way.</li>
-    </ul>
+        <ul class="principles">
+          <li><strong>Git holds the source.</strong> M code lives in files under version control. The database is where it runs.</li>
+          <li><strong>Two engines.</strong> YottaDB and IRIS are both supported, and engine-specific code stays inside the drivers.</li>
+          <li><strong>One way in.</strong> Every tool reaches a live engine through the same driver contract.</li>
+          <li><strong>Verified automatically.</strong> Layer rules, contracts and generated files are checked before every push.</li>
+          <li><strong>Declared data access.</strong> A module states which VistA files it touches, and a scan verifies the declaration.</li>
+          <li><strong>Reversible.</strong> The VistA package is installed, tested, removed and compared before it is relied on.</li>
+          <li><strong>Self-contained programs.</strong> The command-line tools ship as single files, ready to run.</li>
+          <li><strong>Test first.</strong> A test is written, and seen to fail, before the code that satisfies it.</li>
+          <li><strong>Plain names.</strong> Commands use words a developer can guess, and a check keeps it that way.</li>
+        </ul>
       </div>
     </details>
   </div>
@@ -991,8 +833,8 @@ document.documentElement.className += " js";
       Two views of one demonstration VistA system, which holds fictitious patients only.
       <strong>VistA Explorer</strong> shows what the system stores;
       <strong>CPRS Explorer</strong> shows how its clinicians&#8217; desktop is set up.
-      Both are built from a snapshot of the system, so neither one touches it while you look.
-      A third, the <strong>CPRS Web Mock</strong>, needs no system at all: it draws CPRS&#8217;s own
+      Both are built from a snapshot of the system, so you can explore freely.
+      A third, the <strong>CPRS Web Mock</strong>, stands on its own: it draws CPRS&#8217;s own
       screens from CPRS&#8217;s source code.
     </p>
 
@@ -1000,7 +842,7 @@ document.documentElement.className += " js";
 
       <article class="xcard xcard--fm">
         <h3 class="xcard__name">VistA Explorer</h3>
-        <p class="xcard__what">Everything one VistA system actually stores — the data files and
+        <p class="xcard__what">Everything one VistA system actually stores: the data files and
         their fields, where each value is kept, how the files point at one another, and the
         menus and calls on top.</p>
         <figure class="xcard__fig">
@@ -1044,7 +886,7 @@ document.documentElement.className += " js";
             <li class="figrow__item">
               <svg class="ico ico--mid" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="16" height="12" rx="2.5"/></svg>
               <span class="figrow__name">Files and their fields</span>
-              <span class="figrow__d">Every kind of record the system keeps — notes, visits, clinics and thousands more — and the fields each one holds.</span>
+              <span class="figrow__d">Every kind of record the system keeps (notes, visits, clinics and thousands more) and the fields each one holds.</span>
             </li>
             <li class="figrow__item">
               <svg class="ico ico--mid" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h16"/><path d="m14 7 5 5-5 5"/></svg>
@@ -1068,7 +910,7 @@ document.documentElement.className += " js";
 
       <article class="xcard xcard--v">
         <h3 class="xcard__name">CPRS Explorer</h3>
-        <p class="xcard__what">How the clinician&#8217;s desktop is set up at one site — settings,
+        <p class="xcard__what">How the clinician&#8217;s desktop is set up at one site: settings,
         orders, note titles, reminders, consults and alerts, and whether each one is
         reachable.</p>
         <figure class="xcard__fig">
@@ -1111,7 +953,7 @@ document.documentElement.className += " js";
             <li class="figrow__item">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M9 5v5M15 5v5"/></svg>
               <span class="figrow__name">Part by part</span>
-              <span class="figrow__d">Notes, orders, reminders, consults, alerts and more: everything this site has set up, by the part of CPRS a clinician meets it in.</span>
+              <span class="figrow__d">Everything this site has set up, by the part of CPRS a clinician meets it in.</span>
             </li>
             <li class="figrow__item">
               <svg class="ico ico--ok" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m8 12 3 3 5-6"/></svg>
@@ -1121,7 +963,7 @@ document.documentElement.className += " js";
             <li class="figrow__item">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l9.5 16.5h-19z"/><path d="M12 10v4.5M12 17.4v.1"/></svg>
               <span class="figrow__name">A finding</span>
-              <span class="figrow__d">Redundant, missing, inconsistent or non-standard — graded by whether a clinician can actually reach it, and naming the VistA option a coordinator opens to put it right.</span>
+              <span class="figrow__d">Redundant, missing, inconsistent or non-standard, graded by whether a clinician can actually reach it, and naming the VistA option a coordinator opens to put it right.</span>
             </li>
           </ul>
         </figure>
@@ -1132,7 +974,7 @@ document.documentElement.className += " js";
         <h3 class="xcard__name">CPRS Web Mock</h3>
         <p class="xcard__what">CPRS&#8217;s own screens, drawn control for control from its Delphi
         source: the main window, its ten chart tabs and the 178 windows their code can open,
-        which you open layer by layer. Nothing behind it reaches a VistA system.</p>
+        which you open layer by layer. It is fully self-contained.</p>
         <figure class="xcard__fig">
           <svg class="xcard__svg" viewBox="0 0 340 164" role="img"
                aria-label="CPRS's main window drawn to scale at 1200 by 800, with its patient bar, yellow banner and the Orders tab's two columns; over it, the Order a Lab Test window, and over that the Immediate Collection Times window. Labels on the right name them layer 0 to layer 3.">
@@ -1192,12 +1034,11 @@ document.documentElement.className += " js";
      parts, and the link that opens it. A third <main>, hidden until the route
      shows it. Hand-written and ungated, like the rest of the page; where each
      figure comes from:
-       VistA Forge Docs — the deployed copy in forge-docs/ (republished
-         2026-10-14): 399 pages is its search index's page count
-         (pagefind-entry.json); six books are its v, vsl, m, msl, devbox and
-         products folders; 25 VistA Library and 38 M Library modules are the
-         stack map's module lists, the same as v-stdlib/src and m-stdlib/src on
-         2026-11-08; three plugins are the products book's three folders.
+       VistA Forge Docs — the deployed copy in forge-docs/, counted 27 December 2026:
+         429 pages is its 444 index.html files less the front page and the 14 pages of
+         a retired development container that the copy still holds; five books are its
+         v, vsl, m, msl and products folders; 34 M Library modules are m-stdlib/src;
+         three plugins are the products book's three folders.
        VistA Docs — copied from /vdocs-library/, whose figures were measured
          from the published index.db on 2026-11-08. Change them there first. -->
 <main id="docs-home" class="explore" tabindex="-1" hidden>
@@ -1206,10 +1047,10 @@ document.documentElement.className += " js";
     <p class="section__kicker">Docs</p>
     <h2>Two libraries, for two different questions</h2>
     <p class="section__intro">
-      <strong>VistA Forge Docs</strong> is this project&#8217;s own documentation: how to use the
-      tools VistA Forge builds for working on M and VistA.
-      <strong>VistA Docs</strong> is VistA&#8217;s own documentation, written by the VA: how VistA
-      itself works, in the manuals the VA publishes, gathered here so you can search them.
+      <strong>VistA Forge Docs</strong> is this project&#8217;s own documentation: how to use its
+      tools for working on M and VistA.
+      <strong>VistA Docs</strong> is VA&#8217;s documentation: how VistA itself works, in the
+      manuals VA publishes, gathered here so you can search them.
       Building with the tools, start with the first; learning what a VistA package does, the second.
     </p>
 
@@ -1217,32 +1058,31 @@ document.documentElement.className += " js";
 
       <article class="xcard xcard--v">
         <h3 class="xcard__name">VistA Forge Docs</h3>
-        <p class="xcard__what">The reference for the command lines, the standard libraries, the
-        development box and the editor plugins. Each tool&#8217;s pages come from its own repository,
-        and the command reference is generated from the tool itself, so it cannot list a flag the
-        tool does not have.</p>
+        <p class="xcard__what">The reference for the command lines, the libraries and the editor
+        plugins. Each tool&#8217;s pages come from its own repository, and the command reference is
+        generated from the tool itself.</p>
         <ul class="xstats">
-          <li class="xstat"><span class="xstat__n">399</span><span class="xstat__l">pages</span></li>
-          <li class="xstat"><span class="xstat__n">6</span><span class="xstat__l">books</span></li>
-          <li class="xstat"><span class="xstat__n">63</span><span class="xstat__l">library modules</span></li>
+          <li class="xstat"><span class="xstat__n">429</span><span class="xstat__l">pages</span></li>
+          <li class="xstat"><span class="xstat__n">5</span><span class="xstat__l">books</span></li>
           <li class="xstat"><span class="xstat__n">3</span><span class="xstat__l">editor plugins</span></li>
         </ul>
+        <p class="xstats__date">December 2026</p>
         <div class="xcard__fig">
           <ul class="figrow__legend xcard__legend">
             <li class="figrow__item">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M12.5 15h4.5"/></svg>
               <span class="figrow__name">Two command lines</span>
-              <span class="figrow__d">The VistA CLI reads the database, builds, installs and backs out KIDS packages, calls RPCs and keeps configuration as code. The M CLI formats, lints, tests and measures coverage on any M engine.</span>
+              <span class="figrow__d">The VistA command line reads the database, builds, installs and backs out KIDS packages (VistA&#8217;s own package format), calls remote procedures and keeps configuration as code. The M command line formats, checks, tests and measures coverage on YottaDB and InterSystems IRIS.</span>
             </li>
             <li class="figrow__item">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="9.5" y="4" width="5" height="16" rx="1"/><path d="m16 5.6 3-.8 3 14.6-3 .8z"/></svg>
-              <span class="figrow__name">Two standard libraries</span>
-              <span class="figrow__d">The VistA Library&#8217;s 25 modules speak VistA for you: security keys and alerts, parameters, FileMan storage, the RPC Broker, TaskMan. The M Library&#8217;s 38 bring JSON, HTTP, crypto, regex, dates and the rest of the toolkit other languages ship with.</span>
+              <span class="figrow__name">The M library</span>
+              <span class="figrow__d">34 tested modules bring JSON, HTTP, cryptography, regular expressions, dates and other everyday functions to M.</span>
             </li>
             <li class="figrow__item">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></svg>
-              <span class="figrow__name">M DevBox</span>
-              <span class="figrow__d">From nothing installed to a complete M development environment, with your first program running, in about ten minutes.</span>
+              <span class="figrow__name">A local engine</span>
+              <span class="figrow__d">The toolkit sets up a complete VistA on the developer&#8217;s own machine, ready for building and testing.</span>
             </li>
             <li class="figrow__item">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v4M15 3v4"/><rect x="6" y="7" width="12" height="6" rx="1.5"/><path d="M12 13v2.5a4.5 4.5 0 0 1-4.5 4.5"/></svg>
@@ -1256,15 +1096,16 @@ document.documentElement.className += " js";
 
       <article class="xcard xcard--c">
         <h3 class="xcard__name">VistA Docs</h3>
-        <p class="xcard__what">VistA&#8217;s own manuals, from the VA Software Document Library (VDL),
-        the VA&#8217;s public catalog of its software documentation. Every file in the catalog is
-        inventoried, and the current manuals are searchable section by section.</p>
+        <p class="xcard__what">Manuals from the VA Software Document Library, VA&#8217;s public
+        catalog of its software documentation. Every file in the catalog is inventoried, and the
+        current VistA manuals are searchable section by section.</p>
         <ul class="xstats">
           <li class="xstat"><span class="xstat__n">9,080</span><span class="xstat__l">files in the catalog</span></li>
           <li class="xstat"><span class="xstat__n">615</span><span class="xstat__l">current manuals</span></li>
           <li class="xstat"><span class="xstat__n">52,393</span><span class="xstat__l">sections</span></li>
           <li class="xstat"><span class="xstat__n">13.9M</span><span class="xstat__l">words</span></li>
         </ul>
+        <p class="xstats__date">November 2026</p>
         <div class="xcard__fig">
           <ul class="figrow__legend xcard__legend">
             <li class="figrow__item">
@@ -1275,12 +1116,12 @@ document.documentElement.className += " js";
             <li class="figrow__item">
               <svg class="ico ico--base" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>
               <span class="figrow__name">The Inventory</span>
-              <span class="figrow__d">All 9,080 files in the catalog, across 197 applications, and what became of each one, and why.</span>
+              <span class="figrow__d">All 9,080 files in the catalog, across 197 applications, and what became of each one, and why. About a third are for software other than VistA, and are marked as such.</span>
             </li>
             <li class="figrow__item">
               <svg class="ico ico--base" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9.5L4 20z"/><path d="M8.5 10.5h7"/></svg>
               <span class="figrow__name">For AI assistants too</span>
-              <span class="figrow__d">The same index, read the same way, over the Model Context Protocol: every answer cites the section it came from. That server runs beside a copy of the index and is not served from this site.</span>
+              <span class="figrow__d">The same index is available to AI assistants through the Model Context Protocol, and every answer cites the section it came from. That server runs locally, beside a copy of the index.</span>
             </li>
           </ul>
         </div>
@@ -1300,20 +1141,23 @@ document.documentElement.className += " js";
           <img class="brand__mark" src="assets/img/logo.png" alt="" width="28" height="28" loading="lazy" decoding="async">
           VistA Forge
         </a>
-        <div>Hardened. Industry-standardized. AI-integrated. The VistA system, re-engineered.</div>
+        <div>Hardened. Industry-standardized. AI-integrated. The VistA system re-engineered.</div>
       </div>
       <nav class="footer-links" aria-label="Footer">
         <a href="https://github.com/vista-forge">GitHub</a>
-        <a href="https://github.com/orgs/vista-forge/packages/container/package/vista-iris">Container image</a>
-        <a href="https://github.com/vista-forge/tree-sitter-m">M grammar</a>
+        <a href="https://github.com/vista-forge/toolkit-releases">Downloads</a>
       </nav>
     </div>
 
     <p class="disclaimer">
-      <strong>Not affiliated with or endorsed by the US Department of Veterans Affairs.</strong>
-      "VistA" refers to the public-domain VA health information system. These tools operate on
-      VistA source and ship with <strong>fictitious test data only</strong> — never load real
-      patient data — protected health information or personally identifiable information — into instances used with them.
+      Not affiliated with or endorsed by the US Department of Veterans Affairs, Epic Systems
+      Corporation, InterSystems or Amazon Web Services. Their names are used only to identify their
+      products. &#8220;VistA&#8221; refers to the public-domain VA health information system.
+    </p>
+    <p class="disclaimer">
+      These tools operate on VistA source and ship with <strong>fictitious test data only</strong>.
+      Never load real patient data (protected health information or personally identifiable
+      information) into instances used with them.
     </p>
   </div>
 </footer>
@@ -1348,9 +1192,8 @@ document.documentElement.className += " js";
     <a href="https://minty.warg-torino.ts.net/vdb-explorer/">VistA Explorer</a> ·
     <a href="https://minty.warg-torino.ts.net/cprs-configuration/">CPRS Explorer</a> ·
     <a href="/cprsweb/">CPRS Web Mock</a> ·
-    <a href="/forge-docs/map/">Forge reference</a> ·
+    <a href="/forge-docs/map/">VistA Forge Docs</a> ·
     <a href="https://minty.warg-torino.ts.net/vdocs/">VistA Docs</a>.
-    Everything on this page works as it is.
   </p>
 </noscript>
 
@@ -1409,12 +1252,11 @@ document.documentElement.className += " js";
        table of contents (operator, 2026-10-07); the map links on to the
        reference's front page. */
     "docs/forge-reference":       { title: "Forge reference",    url: "/forge-docs/map/" },
-    /* the same reference, opened at one of its six books (linked from the reference itself) */
+    /* the same reference, opened at one of its books (linked from the reference itself) */
     "docs/forge-reference/v":        { title: "Forge reference — VistA CLI",      url: "/forge-docs/v/" },
     "docs/forge-reference/vsl":      { title: "Forge reference — VistA Library", url: "/forge-docs/vsl/" },
     "docs/forge-reference/m":        { title: "Forge reference — M CLI",          url: "/forge-docs/m/" },
     "docs/forge-reference/msl":      { title: "Forge reference — M Library", url: "/forge-docs/msl/" },
-    "docs/forge-reference/devbox":   { title: "Forge reference — M DevBox",       url: "/forge-docs/devbox/" },
     /* SAME ORIGIN: VistA Docs' orientation page, this site's own /vdocs-library/ — what
        is in it and how it works; its two links open the frames below. */
     "docs/vdocs":                    { title: "VistA Documentation",              url: "/vdocs-library/" },

@@ -37,14 +37,16 @@ exactly):
 
 | Figure | How |
 |---|---|
-| suites | `*TST.m` files under the three stdlibs, excluding `dist/` + `kids/` |
-| test cases | `grep -c ';@TEST'` across those files |
+| suites | `*TST.m` files under the two stdlibs, excluding `dist/` + `kids/` |
+| test cases | `grep -c ';@TEST'` across those files. Two patterns gave 2,733 and 2,750 on 2026-12-27, so the page says "more than 2,700": publish a floor when a count depends on the pattern |
 | assertions | count of `^STDASSERT` **less** the `start^`/`report^` pair per file |
 | Go tests | `^func Test[A-Z_]` in `*_test.go`, grouped by `repo.meta.json` `layer` |
 | examples | files in `<stdlib>/examples/programs/`; tags = `@example` in `src/` |
 | gated repos | repos whose `Makefile` has a `check:` target |
 | layer-bearing | repos carrying a `layer` field in `repo.meta.json` |
 | VSL drift gates | prerequisites of v-stdlib's `gates:` target |
+| the live run (suites, checks per engine) | the Saturday run: `~/data/vsl-healthcheck/runs/<stamp>/`. The page carries its DATE; change date and counts together |
+| Forge Docs pages | `index.html` files under `forge-docs/`, less the front page (and less `devbox/` while that retired book is still in the copy) |
 | library modules, entry points | `modules` and the sum of each module's `labels` in `m-stdlib/dist/stdlib-manifest.json` + `v-stdlib/dist/vsl-manifest.json` (published labels only; each repo's `manifest-check` holds them to source) — 38 + 25 = 63 modules, 347 + 233 = 580 entry points on 2026-11-08 |
 
 ⚠️ **A committed measurement artifact can be stale.** `m-stdlib/test-results.json`
