@@ -17,7 +17,7 @@ bottom.
 
 1. **Hero** (`#vista`): what VistA is and its scope, with two short columns
    (built by VA for veteran care; the same foundations as Epic). Then its own
-   section, **VistA foundations** (`#foundations`, the operator's title): four
+   section, **VistA today** (`#today`, the operator's title): four
    cards (one database, one code base, one cloud, one platform), the lead that Forge builds on this
    foundation, what Forge adds, and ONE button, the toolkit download. The
    introduction comes first (operator, 2026-12-27).
