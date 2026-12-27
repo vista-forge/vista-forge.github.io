@@ -19,8 +19,8 @@ bottom.
    than an EHR** (operator, 2026-12-27): half clinical, half closer to an ERP
    system for veterans' care and benefits. Four short blocks: the two halves,
    built by VA for veteran care, the same foundations as Epic. Then its own
-   section, **VistA today** (`#today`, the operator's title): four
-   cards (one database, one code base, one cloud, one platform), the lead that Forge builds on this
+   section, **VistA today** (`#today`, the operator's title): three
+   cards (one common core, one platform, one cloud), the lead that Forge builds on this
    foundation, what Forge adds, and ONE button, the toolkit download. The
    introduction comes first (operator, 2026-12-27).
 2. **The three words as three cards**, each with its claim in a line: *safe,
@@ -41,13 +41,17 @@ bottom.
 * The **common core** (about 4 million lines) is the centerpiece of the story.
   The page says Forge provides the tools for it, never that Forge manages VA's
   systems: it has run on demonstration systems only.
-* The section title says "one database" (the operator's words, 2026-12-27). Its
-  card must keep saying what that means, the same database **platform** in every
-  system: each of the 130 has its own database. "The same as Epic" is said of
-  the platform too.
+* The section title is **one common core, one platform, one cloud** (2026-12-27).
+  The operator found "one code base, one database" too geeky; the point is that
+  nearly identical code makes 130 systems manageable as one. Do not bring back
+  "one database": each of the 130 has its own, and what they share, with each
+  other and with Epic, is the IRIS platform.
 * Positive, forward-looking wording for technical readers; no next steps, no
   proposals to VA. Source code is "available on request"; the toolkit is the
   public download.
+* **New text goes into the text artifact first; push only after the operator has
+  read it and says so** (2026-12-27: two rewrites had gone live before they
+  could read them). Every push to `main` publishes the site.
 
 ⚠️ **"How does it work" is a technical detail and belongs in the fold.** The
 temptation on every future edit is to move a good technical fact up because it
