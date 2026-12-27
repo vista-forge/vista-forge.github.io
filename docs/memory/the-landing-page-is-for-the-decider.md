@@ -31,7 +31,11 @@ bottom.
 * Compare VistA with **Epic only**: same M language and database, both on IRIS.
   Name no other record system, and keep every kind of VA politics off the page.
 * **Exactly 130** VistA systems, never "about". **99.62%** is our own count by
-  line between two systems (foia and vehu), so the page says "two systems".
+  line between two systems (foia and vehu), so the page says "two systems";
+  for all 130 it says "nearly identical", VA's own published words.
+* The **common core** (about 4 million lines) is the centerpiece of the story.
+  The page says Forge provides the tools for it, never that Forge manages VA's
+  systems: it has run on demonstration systems only.
 * Positive, forward-looking wording for technical readers; no next steps, no
   proposals to VA. Source code is "available on request"; the toolkit is the
   public download.

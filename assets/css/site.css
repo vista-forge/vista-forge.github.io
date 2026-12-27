@@ -930,6 +930,7 @@ body.is-framed {
 }
 .hero__lead strong { color: var(--text); font-weight: 600; }
 .hero__lead--first { font-size: 1.16rem; margin-bottom: 0.6rem; }
+.hero__lead--more { margin-bottom: 0.9rem; }
 .hero__h {
   font-size: 1.16rem;
   line-height: 1.3;
