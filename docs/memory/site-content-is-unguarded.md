@@ -74,3 +74,16 @@ the published `~/data/vdocs/index.db` (read-only `sqlite3 -readonly`), and nothi
 and measured as 9,080 listings and 197 applications (178 have an active listing). The pipeline row
 is `vdocs`'s `cli/app.py:build_stages` (16 stages); the MCP tools are `src/vdocs/server/mcp.py` —
 both in the vdocs project repo, which the page describes but never links (private).
+
+## Reference artifacts, kept on purpose (operator, 2026-12-27)
+
+Read these before changing the site's claims or numbers, and never delete them.
+All three are private to the operator:
+
+- Claims audit, the adversarial analysis of every claim and number on the page
+  as it stood before the December 2026 rewrite:
+  https://claude.ai/artifact/GfdqfmgzaV99BbtHUjVxSf
+- The page text, with what changed and why, and a source for each outside claim:
+  https://claude.ai/artifact/6rDV2TYnoYuy1PUhJaR2bJ
+- A copy of the page as designed on 2026-12-27, with the section bar:
+  https://claude.ai/artifact/M3LCBkoeMNukDwGNjxhyWM
