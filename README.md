@@ -53,8 +53,8 @@ can be linked to:
 | `#/docs/forge-reference` | the generated `m`/`v` surface reference, in a frame, opened on its stack map (`/forge-docs/map/`): the whole stack drawn as layers, each part a link into its chapter |
 | `#/docs/forge-reference/<book>` | the same, opened at one of its five books: `v`, `vsl`, `m`, `msl`, `products` (VSCode) |
 | `#/docs/vdocs` | VistA Docs' orientation page, titled *VistA Documentation*, this site's own `/vdocs-library/`, in a frame (same origin): what the Inventory and the Library hold, and how the web app and the MCP server read one index; its two links open the next two routes |
-| `#/docs/vdocs/library` | the Library — the VA's own manuals, full-text searchable — served live by vdocs-web from the project's host, in a frame |
-| `#/docs/vdocs/inventory` | the same app opened on its Inventory (`/vdocs/#inventory`): every file the VA Software Document Library lists |
+| `#/docs/vdocs/library` | the Library — the VA's own manuals, full-text searchable — this site's own `/vista-docs/`, in a frame |
+| `#/docs/vdocs/inventory` | the same app opened on its Inventory (`/vista-docs/#inventory`): every file the VA Software Document Library lists |
 | `#<section>` | a bare legacy anchor — read as `#/architecture/<section>` |
 
 That last row is load-bearing: the published reference's own nav links back here
@@ -86,10 +86,11 @@ names the fields); like everything else on the page, nothing re-checks it.
 ### The frames
 
 VistA Explorer and CPRS Explorer are served from the project's own machine over
-a public Tailscale Funnel (`minty.warg-torino.ts.net`), and so is **VistA Docs'
-app, at `/vdocs/`**: vdocs-web, a live server over the
-manuals' 363 MB index rather than a static copy, run as a user service and given
-its own Funnel path (`docs/proposals-by-status/completed/vista-documentation-library/`, VL-D1–VL-D3). **The CPRS Web Mock is
+a public Tailscale Funnel (`minty.warg-torino.ts.net`). **VistA Docs' app is
+`/vista-docs/`**, on this same origin: the public repo `vista-docs`, published by
+its own GitHub Pages site under this address. It is plain files, searched in the
+reader's browser, so it does not depend on the project's machine; `vista-atlas`
+builds it from the public manuals release (`npm run site` there). **The CPRS Web Mock is
 this site's own `/cprsweb/`**, framed from the same origin like Docs. **Docs frames this
 site's own `/forge-docs/`** — the copy in this repo, refreshed from the same
 build the publish host serves, so it is the same bytes without an origin
