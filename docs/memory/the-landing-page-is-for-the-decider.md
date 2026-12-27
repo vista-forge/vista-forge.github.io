@@ -15,15 +15,16 @@ bottom.
 
 ## The shape, which is the decision
 
-1. **Hero** (`#vista`): what VistA is, and first of all that it is **far more
-   than an EHR** (operator, 2026-12-27): half clinical, half closer to an ERP
-   system for veterans' care and benefits. Four short blocks: the two halves,
-   built by VA for veteran care, the same foundations as Epic. Then its own
-   section, **VistA today** (`#today`, the operator's title): three
-   cards (one common core, one platform, one cloud), the lead that Forge builds on this
-   foundation, what Forge adds, and ONE button, the toolkit download. The
-   introduction comes first (operator, 2026-12-27).
-2. **The three words as three cards**, each with its claim in a line: *safe,
+1. **What is VistA?** (`#vista`), the ONE section about VistA: VA's integrated
+   healthcare delivery platform, and **far more than an EHR** (half clinical,
+   half closer to an ERP system for veterans' care and benefits), then one
+   common core, one platform, one cloud. "VistA today" was a section of its own
+   for a few hours; the operator merged it (2026-12-27) because both described
+   the same system. Epic is compared once, under "One platform".
+   Then **Why VistA Forge?** (`#why`): the transition from one core, platform
+   and cloud to managing 4 million lines of code with AI, what Forge provides,
+   and ONE button, the toolkit download.
+2. **The three words as three cards**, closing `#why`, each with its claim in a line: *safe,
    tested, reversible change* · *current tools for a proven language* · *the same
    checks for people and AI*.
 3. **One section per claim**: a figure, then three columns: **what it is · how
@@ -31,7 +32,7 @@ bottom.
 4. **`#technical`**: ONE fold, shut, holding everything else.
 
 **The section bar** (`#jump`, operator, 2026-12-27) names the five main
-sections: what VistA is, VistA today, and one per claim. A section added or
+sections: What is VistA?, Why VistA Forge?, and one per claim. A section added or
 renamed changes the bar, the Home menu and the text artifact together. The test
 results have no section of their own: they open *Hardened* (`#evidence`),
 because the testing is what lets AI work on VistA.
@@ -46,7 +47,7 @@ because the testing is what lets AI work on VistA.
 * The **common core** (about 4 million lines) is the centerpiece of the story.
   The page says Forge provides the tools for it, never that Forge manages VA's
   systems: it has run on demonstration systems only.
-* The section title is **one common core, one platform, one cloud** (2026-12-27).
+* The heading is **one common core, one platform, one cloud** (2026-12-27).
   The operator found "one code base, one database" too geeky; the point is that
   nearly identical code makes 130 systems manageable as one. Do not bring back
   "one database": each of the 130 has its own, and what they share, with each

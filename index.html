@@ -51,11 +51,11 @@ document.documentElement.className += " js";
               <p class="menu__head">On this page</p>
               <a class="menu__item" href="#/architecture/vista">
                 <span class="menu__name">What is VistA?</span>
-                <span class="menu__desc">Far more than a health record: half clinical, half everything that runs around it.</span>
+                <span class="menu__desc">Far more than a health record: one common core, one platform, one cloud.</span>
               </a>
-              <a class="menu__item" href="#/architecture/today">
-                <span class="menu__name">VistA today</span>
-                <span class="menu__desc">One common core, one platform, one cloud.</span>
+              <a class="menu__item" href="#/architecture/why">
+                <span class="menu__name">Why VistA Forge?</span>
+                <span class="menu__desc">AI-first tools to manage 4 million lines of code as one system.</span>
               </a>
               <a class="menu__item" href="#/architecture/hardened">
                 <span class="menu__name">Hardened</span>
@@ -171,7 +171,7 @@ document.documentElement.className += " js";
 <nav class="jump" id="jump" aria-label="Sections of this page">
   <div class="wrap">
     <a href="#/architecture/vista">What is VistA?</a>
-    <a href="#/architecture/today">VistA today</a>
+    <a href="#/architecture/why">Why VistA Forge?</a>
     <a href="#/architecture/hardened">Hardened</a>
     <a href="#/architecture/standardized">Industry-standardized</a>
     <a href="#/architecture/ai-integrated">AI-integrated</a>
@@ -188,7 +188,10 @@ document.documentElement.className += " js";
      routines both hold, generated ones included: 4,003,019 in foia. 130 is VA's own
      published count of its VistA systems. 197 applications is VA's
      document library, counted from the VistA Docs index: 100 in its clinical
-     section, 38 financial and administrative, 37 infrastructure, 22 other. -->
+     section, 38 financial and administrative, 37 infrastructure, 22 other.
+     Nearly 40,000 routines and some 450,000 calls from one routine to another
+     were counted the same day in the same two systems: 39,421 and 459,362 in
+     vehu, 37,773 and 441,710 in foia. -->
 <section class="hero" id="vista">
   <div class="wrap">
     <h1>VistA <span class="forge">Forge</span></h1>
@@ -196,10 +199,10 @@ document.documentElement.className += " js";
 
     <h2 class="hero__h">What is VistA?</h2>
     <p class="hero__lead hero__lead--first">
-      <strong>VistA is far more than an electronic health record.</strong> It is the integrated
-      system that the US Department of Veterans Affairs built to run its hospitals: clinical care,
-      veterans&#8217; eligibility and benefits, finance, logistics and operations. It runs at every
-      VA medical center.
+      <strong>VistA is VA&#8217;s integrated healthcare delivery platform, through which VA provides
+      medical care and benefits to veterans at all of its medical centers nationwide.</strong>
+      It is far more than an electronic health record: it also runs eligibility and benefits,
+      finance, logistics and operations.
     </p>
 
     <div class="hero__cols">
@@ -227,59 +230,65 @@ document.documentElement.className += " js";
           institutional knowledge in working code, ready to be extended.
         </p>
       </div>
-      <div>
-        <h3 class="hero__h">The same foundations as Epic</h3>
-        <p>
-          Both <a href="https://en.wikipedia.org/wiki/VistA">VistA</a> and
-          <a href="https://en.wikipedia.org/wiki/Epic_Systems">Epic</a> were developed in the late
-          1970s, and both run on the same M technology and database.
-        </p>
-      </div>
     </div>
-  </div>
-</section>
 
-<!-- ══════════════ VistA today ══════════════ -->
-<section class="section" id="today">
-  <div class="wrap">
-    <p class="section__kicker">The foundation</p>
-    <h2>VistA today: one common core, one platform, one cloud</h2>
-    <p class="hero__lead hero__lead--first">
-      <strong>VistA is VA&#8217;s integrated healthcare delivery platform, through which VA provides
-      medical care and benefits to veterans at all of its medical centers nationwide.</strong>
-      Its 130 systems share one common core, running on one platform, in one cloud, built on the
-      same industry-leading platform and technology as Epic. It is the foundation that VistA Forge
-      builds on.
+    <!-- The id keeps old links to the "VistA today" section working. -->
+    <div id="today">
+    <h3 class="hero__h">One common core, one platform, one cloud</h3>
+    <p class="hero__lead">
+      <strong>All 130 VistA systems share one common core, on one platform, in one cloud.</strong>
+      Together they form one nationwide system that can be managed and improved as a whole.
     </p>
 
     <ul class="ones">
       <li>
-        <h3>One common core</h3>
+        <h4>One common core</h4>
         <p>VA has standardized all <strong>130 VistA systems</strong> to one common core of about
           <strong>4 million lines of code</strong>, nearly identical from system to system. In our own
           line-by-line comparison of two systems, <strong>99.62%</strong> of the hand-written code they
           share is the same.</p>
       </li>
       <li>
-        <h3>One platform</h3>
-        <p><a href="https://www.intersystems.com/futureva/">Every VistA system runs on InterSystems IRIS</a>,
-          the same commercial platform that <a href="https://www.intersystems.com/news/intersystems-iris-data-platform-adopted-by-epic-for-its-new-generation-of-high-performance-scalability-and-architecture-flexibility/">runs Epic</a>.</p>
+        <h4>One platform</h4>
+        <p>Both <a href="https://en.wikipedia.org/wiki/VistA">VistA</a> and
+          <a href="https://en.wikipedia.org/wiki/Epic_Systems">Epic</a> were developed in the late 1970s,
+          and both run on the same M technology and database. Today
+          <a href="https://www.intersystems.com/futureva/">every VistA system runs on InterSystems IRIS</a>,
+          the same industry-leading platform that <a href="https://www.intersystems.com/news/intersystems-iris-data-platform-adopted-by-epic-for-its-new-generation-of-high-performance-scalability-and-architecture-flexibility/">runs Epic</a>.</p>
       </li>
       <li>
-        <h3>One cloud</h3>
+        <h4>One cloud</h4>
         <p><a href="https://veteransengineering.net/veterans-engineering-part-of-largest-ehr-migration-in-history/">Since 2024</a>,
           all 130 systems run in the VA Enterprise Cloud on Amazon Web Services, a
           <a href="https://department.va.gov/privacy/wp-content/uploads/sites/5/2026/04/FY26VistAAdaptiveMaintenanceVAMPIA.pdf">FedRAMP High, HIPAA-compliant environment</a>.</p>
       </li>
     </ul>
 
-    <p class="hero__lead">
-      <strong>The common core is what makes 130 systems manageable as one.</strong> Because their code
-      is nearly identical, complexity stays under control, and an improvement can be engineered once,
-      centrally, for all of them. VistA Forge provides the AI-first, AI-integrated tools for that work.
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ why VistA Forge, and the three claims stated ══════════════ -->
+<section class="section" id="why">
+  <div class="wrap">
+    <h2>Why VistA Forge?</h2>
+    <p class="hero__lead hero__lead--first">
+      <strong>One common core, one platform and one cloud make it possible to manage VistA as one
+      system. VistA Forge provides the AI-first, AI-integrated tools to do it.</strong> Because the
+      code is nearly identical in all 130 systems, an improvement can be engineered once, centrally,
+      for all of them.
     </p>
 
-    <h3>What VistA Forge adds</h3>
+    <h3 class="why__h">4 million lines of code, managed with AI</h3>
+    <p class="hero__lead">
+      A single VistA system holds about 4 million lines of code in nearly 40,000 routines, with some
+      450,000 calls from one routine to another, so a change in one place can reach many others. AI can
+      search, read and help change code at that scale. To rely on its work, developers need tests,
+      checks and references that confirm every change.
+      <strong>That is the need VistA Forge meets.</strong>
+    </p>
+
+    <h3 class="why__h">What VistA Forge provides</h3>
     <p class="hero__lead">
       Automated tests, command-line tools, libraries and searchable references, integrated so
       that developers and AI agents work on the core together, with the same tools and the same
@@ -288,14 +297,9 @@ document.documentElement.className += " js";
 
     <p class="hero__go"><a class="btn btn--primary" href="https://github.com/vista-forge/toolkit-releases">Download the toolkit for Linux, Mac or Windows</a></p>
     <p class="hero__note">Downloads come with checksums. Source code is available on request.</p>
-  </div>
-</section>
 
-<!-- ══════════════ the three claims, stated ══════════════ -->
-<section class="section" id="why">
-  <div class="wrap">
-    <p class="section__kicker">The three claims</p>
-    <h2>Hardened. Industry-standardized. AI-integrated.</h2>
+    <h3 class="why__h">The three claims</h3>
+    <p class="hero__tag">Hardened. Industry-standardized. AI-integrated.</p>
     <p class="section__intro">
       Each word names something VistA Forge makes possible:
       <strong>changing VistA safely</strong>,
@@ -1679,8 +1683,8 @@ document.documentElement.className += " js";
   /* ---------- the section bar ---------- */
 
   /* Marks the main section being read: the last one whose top has passed a
-     line a third of the way down the window. Between two of the five (the
-     three claims' overview, the technical reference) none is marked. */
+     line a third of the way down the window. In the technical
+     reference, which is not one of the five, none is marked. */
   var jump = document.getElementById("jump");
   var jumpRow = jump.querySelector(".wrap");
   var jumpLinks = jump.querySelectorAll("a");
