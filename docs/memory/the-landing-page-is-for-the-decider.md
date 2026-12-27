@@ -15,8 +15,10 @@ bottom.
 
 ## The shape, which is the decision
 
-1. **Hero** (`#vista`): what VistA is and its scope, with two short columns
-   (built by VA for veteran care; the same foundations as Epic). Then its own
+1. **Hero** (`#vista`): what VistA is, and first of all that it is **far more
+   than an EHR** (operator, 2026-12-27): half clinical, half closer to an ERP
+   system for veterans' care and benefits. Four short blocks: the two halves,
+   built by VA for veteran care, the same foundations as Epic. Then its own
    section, **VistA today** (`#today`, the operator's title): four
    cards (one database, one code base, one cloud, one platform), the lead that Forge builds on this
    foundation, what Forge adds, and ONE button, the toolkit download. The
