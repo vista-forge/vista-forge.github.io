@@ -879,7 +879,7 @@ body.is-framed {
 /* ---------- hero ---------- */
 
 .hero {
-  /* what VistA is, in four cards, then three short columns, then the one download button
+  /* what VistA is and its scope; VistA foundations is the section after it
      (operator, 2026-12-27) */
   padding: 1.75rem 0 2.75rem;
   border-bottom: 1px solid var(--border);
@@ -936,7 +936,7 @@ body.is-framed {
   letter-spacing: -0.012em;
   margin: 0 0 0.5rem;
 }
-/* VistA today: one platform, one core, one database technology, one cloud */
+/* VistA foundations: one database, one code base, one cloud, one platform */
 .ones {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -960,8 +960,9 @@ body.is-framed {
 @media (max-width: 560px) { .ones { grid-template-columns: minmax(0, 1fr); } }
 .hero__cols {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
   gap: 1.6rem 2.2rem;
+  margin-top: 1.6rem;
 }
 @media (max-width: 900px) { .hero__cols { grid-template-columns: minmax(0, 1fr); } }
 .hero__cols p { margin: 0; font-size: 0.96rem; color: var(--text-dim); max-width: 66ch; }
