@@ -59,7 +59,7 @@ document.documentElement.className += " js";
               </a>
               <a class="menu__item" href="#/architecture/hardened">
                 <span class="menu__name">Hardened</span>
-                <span class="menu__desc">Tests first, automatic checks before every push, and reversible installation.</span>
+                <span class="menu__desc">More than 10,000 automated tests, checks before every push, and reversible installation.</span>
               </a>
               <a class="menu__item" href="#/architecture/standardized">
                 <span class="menu__name">Industry-standardized</span>
@@ -68,10 +68,6 @@ document.documentElement.className += " js";
               <a class="menu__item" href="#/architecture/ai-integrated">
                 <span class="menu__name">AI-integrated</span>
                 <span class="menu__desc">Commands that describe themselves, and the same checks for people and AI.</span>
-              </a>
-              <a class="menu__item" href="#/architecture/evidence">
-                <span class="menu__name">Evidence today</span>
-                <span class="menu__desc">Test results on two live demonstration systems, one on each database engine.</span>
               </a>
             </div>
             <div class="menu__col menu__col--thin">
@@ -169,6 +165,19 @@ document.documentElement.className += " js";
 <div id="view-doc">
 
 <main id="main" tabindex="-1">
+
+<!-- The section bar (operator, 2026-12-27): the page's five main sections,
+     under the banner at every scroll position, with the one being read
+     marked by the script at the end. -->
+<nav class="jump" id="jump" aria-label="Sections of this page">
+  <div class="wrap">
+    <a href="#/architecture/vista">What is VistA?</a>
+    <a href="#/architecture/today">VistA today</a>
+    <a href="#/architecture/hardened">Hardened</a>
+    <a href="#/architecture/standardized">Industry-standardized</a>
+    <a href="#/architecture/ai-integrated">AI-integrated</a>
+  </div>
+</nav>
 
 <!-- ══════════════ hero ══════════════
      Hand-written and ungated. Where the figures here and in the next
@@ -277,6 +286,7 @@ document.documentElement.className += " js";
     </p>
 
     <p class="hero__go"><a class="btn btn--primary" href="https://github.com/vista-forge/toolkit-releases">Download the toolkit for Linux, Mac or Windows</a></p>
+    <p class="hero__note">Downloads come with checksums. Source code is available on request.</p>
   </div>
 </section>
 
@@ -321,6 +331,44 @@ document.documentElement.className += " js";
       A system that hospitals depend on should change in small steps, each one tested and each one
       reversible. <strong>VistA Forge builds those steps into the tools.</strong>
     </p>
+
+    <!-- 10,000+ is 7,730 Go test functions and 2,750 M test cases, counted
+         27 December 2026 as the technical reference's comment says. 14,045 is
+         both systems' counts from the Saturday run of 26 December 2026: the
+         VistA package (VSL*1.0*122) installed, tested, removed and compared on
+         the two live demonstration systems. Change the date and the counts
+         together. The id keeps old links to the evidence section working. -->
+    <div id="evidence">
+      <h3>The testing behind VistA Forge</h3>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat__num">10,000+</div>
+          <div class="stat__label">automated tests cover VistA Forge&#8217;s own code: its command-line tools and its libraries for M</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num">14,045</div>
+          <div class="stat__label">checks passed on two live demonstration VistA systems: 7,052 on YottaDB and 6,993 on InterSystems IRIS</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num">94.3%</div>
+          <div class="stat__label">line coverage of the core M library, measured in November 2026</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num">30+</div>
+          <div class="stat__label">code repositories checked every night</div>
+        </div>
+      </div>
+      <p class="section__intro">
+        On 26 December 2026, VistA Forge&#8217;s own VistA package was installed, tested and removed on
+        both systems. All 32 test suites passed on each, and both then matched their starting state.
+      </p>
+      <p class="section__intro">
+        <strong>This testing is what makes AI practical for developing and maintaining VistA.</strong>
+        Development is test-driven: the test comes first, then the code. Continuous integration runs
+        the checks before every push and again every night. An AI gets clear feedback at every step,
+        and people get the evidence they need to judge its work.
+      </p>
+    </div>
 
     <figure class="fig">
       <figcaption class="fig__cap">How a change moves</figcaption>
@@ -583,40 +631,6 @@ document.documentElement.className += " js";
         </ul>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- ══════════════ evidence today ══════════════
-     From the Saturday run of 26 December 2026: the VistA package (VSL*1.0*122)
-     installed, tested, removed and compared on the two live demonstration
-     systems. Change the date and both counts together. -->
-<section class="section" id="evidence">
-  <div class="wrap">
-    <p class="section__kicker">Evidence today</p>
-    <h2>Verified on both database engines</h2>
-    <p class="lede">
-      <strong>On 26 December 2026, VistA Forge&#8217;s own VistA package was installed on two live
-      demonstration VistA systems, tested, and removed.</strong> All 32 test suites passed on both.
-      After removal, both systems matched their starting state. Both hold fictitious patients only.
-    </p>
-    <div class="stats stats--three">
-      <div class="stat">
-        <div class="stat__num">7,052</div>
-        <div class="stat__label">checks passed on YottaDB</div>
-      </div>
-      <div class="stat">
-        <div class="stat__num">6,993</div>
-        <div class="stat__label">checks passed on InterSystems IRIS</div>
-      </div>
-      <div class="stat">
-        <div class="stat__num">32</div>
-        <div class="stat__label">test suites, all passed on both systems</div>
-      </div>
-    </div>
-    <p class="section__intro section__intro--last">
-      The tools can be downloaded today for Linux, Mac and Windows, with checksums, from
-      <a href="https://github.com/vista-forge/toolkit-releases">toolkit-releases</a>. Source code is available on request.
-    </p>
   </div>
 </section>
 
@@ -1621,6 +1635,42 @@ document.documentElement.className += " js";
     if (to) to.focus();
   });
 
+  /* ---------- the section bar ---------- */
+
+  /* Marks the main section being read: the last one whose top has passed a
+     line a third of the way down the window. Between two of the five (the
+     three claims' overview, the technical reference) none is marked. */
+  var jump = document.getElementById("jump");
+  var jumpRow = jump.querySelector(".wrap");
+  var jumpLinks = jump.querySelectorAll("a");
+  var sections = landing.querySelectorAll(":scope > section[id]");
+  var jumpOn = null;
+  var jumpDue = false;
+
+  function spy() {
+    jumpDue = false;
+    if (viewDoc.hidden || landing.hidden) return;
+    var line = window.innerHeight / 3;
+    var id = "";
+    for (var i = 0; i < sections.length; i++) {
+      if (sections[i].getBoundingClientRect().top <= line) id = sections[i].id;
+    }
+    if (window.scrollY < 8) id = sections[0].id;
+    if (id === jumpOn) return;
+    jumpOn = id;
+    for (var j = 0; j < jumpLinks.length; j++) {
+      var a = jumpLinks[j];
+      if (a.getAttribute("href") !== "#/" + DEFAULT_ROUTE + "/" + id) { a.removeAttribute("aria-current"); continue; }
+      a.setAttribute("aria-current", "true");
+      /* on a phone the row is wider than the screen: bring the marked one in */
+      jumpRow.scrollLeft = a.offsetLeft - (jumpRow.clientWidth - a.offsetWidth) / 2;
+    }
+  }
+  function spySoon() { if (!jumpDue) { jumpDue = true; requestAnimationFrame(spy); } }
+  window.addEventListener("scroll", spySoon, { passive: true });
+  window.addEventListener("resize", spySoon);
+  window.addEventListener("hashchange", spySoon);
+
   /* ---------- go ---------- */
 
   window.addEventListener("hashchange", route);
@@ -1632,6 +1682,7 @@ document.documentElement.className += " js";
     if (a.getAttribute("href") === location.hash) { e.preventDefault(); route(); }
   });
   route();
+  spy();
 })();
 </script>
 

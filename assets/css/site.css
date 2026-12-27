@@ -61,6 +61,8 @@
      from the viewport — one declaration, or the frame drifts a few pixels off
      the bottom of the screen */
   --header-h: 60px;
+  /* the landing page's section bar, under the banner */
+  --jump-h: 44px;
 }
 
 * { box-sizing: border-box; }
@@ -1015,6 +1017,42 @@ body.is-framed {
 
 /* ---------- sections ---------- */
 
+/* the landing page's section bar: sticks under the banner. A target scrolls
+   to just below both; .section's own top padding covers the banner. */
+.jump {
+  position: sticky;
+  top: var(--header-h);
+  z-index: 40;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+.jump .wrap {
+  position: relative;
+  display: flex;
+  gap: 1.9rem;
+  height: var(--jump-h);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.jump .wrap::-webkit-scrollbar { display: none; }
+.jump a {
+  flex: none;
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid transparent;
+  color: var(--text-dim);
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.jump a:hover { color: var(--text); text-decoration: none; }
+.jump a[aria-current] { color: var(--vista-bright); border-bottom-color: var(--vista); }
+.jump a:focus-visible { outline-offset: -3px; }
+@media (max-width: 700px) { .jump .wrap { gap: 1.3rem; } }
+#main .hero { scroll-margin-top: calc(var(--header-h) + var(--jump-h) + 1px); }
+#main .section { scroll-margin-top: var(--jump-h); }
+#main .section--fold, #main .subsection, #evidence { scroll-margin-top: calc(var(--header-h) + var(--jump-h) + 1rem); }
+
 .section { padding: 4.5rem 0; border-bottom: 1px solid var(--border); }
 .section--flush { border-bottom: none; }
 
@@ -1042,7 +1080,9 @@ body.is-framed {
 }
 .section__intro strong { color: var(--text); font-weight: 600; }
 .section__intro--after { margin-top: 1.6rem; }
-.section__intro--last { margin: 1.6rem 0 0; }
+#evidence { margin: 2rem 0 2.5rem; }
+#evidence .stats { margin: 0.9rem 0 1.4rem; }
+#evidence .section__intro { margin-bottom: 1rem; }
 
 h3 {
   font-size: 1.12rem;
@@ -1276,10 +1316,8 @@ h3 {
   gap: 1rem;
   margin-bottom: 2.5rem;
 }
-.stats--three { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 900px) { .stats { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 480px) { .stats { grid-template-columns: 1fr; } }
-@media (max-width: 900px) { .stats--three { grid-template-columns: 1fr; } }
 
 .stat {
   border: 1px solid var(--border);

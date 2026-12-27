@@ -28,8 +28,13 @@ bottom.
    checks for people and AI*.
 3. **One section per claim**: a figure, then three columns: **what it is · how
    it works · what it is worth**.
-4. **`#evidence`**: the latest dated run on the two live demonstration systems.
-5. **`#technical`**: ONE fold, shut, holding everything else.
+4. **`#technical`**: ONE fold, shut, holding everything else.
+
+**The section bar** (`#jump`, operator, 2026-12-27) names the five main
+sections: what VistA is, VistA today, and one per claim. A section added or
+renamed changes the bar, the Home menu and the text artifact together. The test
+results have no section of their own: they open *Hardened* (`#evidence`),
+because the testing is what lets AI work on VistA.
 
 ## What the operator settled for the text (2026-12-27)
 
