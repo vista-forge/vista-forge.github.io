@@ -6,6 +6,11 @@ phase: landed
 
 # The VistA Documentation Library on the org site
 
+> **Replaced 2026-12-27.** VistA Docs is now plain files at
+> <https://vista-forge.github.io/vista-docs/>, built from vista-atlas, so VL-D2 no longer holds:
+> vdocs-web is retired and its server switched off. The Docs menu entry and `#/docs/vdocs` stay.
+> What follows is the record as it stood.
+
 The operator asked, 2026-11-07, for vdocs-web — the navigator over the VA's own VistA manuals,
 built in `~/projects` — to be published on <https://vista-forge.github.io> and to appear in the
 Docs menu as **VistA Documentation Library**. This page records the rulings that made that
