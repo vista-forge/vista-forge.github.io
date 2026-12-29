@@ -19,7 +19,7 @@ prototypes/           guides to the project's prototypes, the same shape; index.
 proposals/            designs for work not yet built, the same shape; index.html GENERATED
 research/             evidence reviews and proposals with references, the same shape; index.html GENERATED
 vdocs-library/        VistA Docs' orientation page ("VistA Documentation"); hand-written, its figures
-                      measured from the published index.db (2026-12-28) and ungated
+                      measured from the published index.db (2026-12-29) and ungated
 scripts/artifacts_index.py  generates the four index.html pages from their folders
 ```
 
