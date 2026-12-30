@@ -70,6 +70,18 @@ Not one drawn image and not a generated one: HTML figures reflow on a phone
 labels are the page's own text. The operator considered generated infographics
 on 2026-09-20 and **chose to keep the HTML ones**.
 
+**The nationwide picture under "What is VistA?" (operator, 2026-12-30)** is
+inline SVG and HTML, for the same reason. What the operator settled:
+
+* The cloud on the left, a horizontal two-way arrow, the US map on the right,
+  **in one row at every width, phones included**. Do not stack it.
+* The servers are a compact **10 x 10 square under the label "VistA cloud
+  grid"**: an illustration, not a count. The text beside it still says 130.
+* The map says **1,380 VA health care facilities**, VA's published count.
+  1,500 was offered first and has no VA source.
+* Its note says Forge has run on demonstration systems so far, because the
+  drawing puts Forge inside the cloud.
+
 ## Two things the restructure broke, both fixed — expect them again
 
 * **Nested folds need every ANCESTOR opened**, not just the nearest. The router
