@@ -16,9 +16,12 @@ bottom.
 ## The shape, which is the decision
 
 1. **What is VistA?** (`#vista`), the ONE section about VistA: VA's integrated
-   healthcare delivery platform, and **far more than an EHR** (half clinical,
-   half closer to an ERP system for veterans' care and benefits), then one
-   common core, one platform, one cloud. "VistA today" was a section of its own
+   healthcare delivery platform, and **not only an EHR but an integrated
+   hospital management and benefits management system** (the operator's wording,
+   2026-12-30, replacing "far more than an EHR", which read as marketing; said
+   once, in the opening paragraph: the three cards under it, half EHR, half ERP and
+   built by VA, were dropped by the operator on 2026-12-30), then one common
+   core, one platform, one cloud. "VistA today" was a section of its own
    for a few hours; the operator merged it (2026-12-27) because both described
    the same system. Epic is compared once, under "One platform".
    Then **Why VistA Forge?** (`#why`): the transition from one core, platform
