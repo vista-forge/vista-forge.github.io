@@ -75,8 +75,11 @@ inline SVG and HTML, for the same reason. What the operator settled:
 
 * The cloud on the left, a horizontal two-way arrow, the US map on the right,
   **in one row at every width, phones included**. Do not stack it.
-* The servers are a compact **10 x 10 square under the label "VistA cloud
-  grid"**: an illustration, not a count. The text beside it still says 130.
+* **The cloud box and the map are the same size**, width and height, and the two
+  bars are as wide as the grid. Rows of servers are what gives way (3 of 14).
+* **The arrow is at the center of the page.**
+* The servers, under the label **"VistA cloud grid"**, are an illustration,
+  not a count. The text beside it still says 130.
 * The map says **1,380 VA health care facilities**, VA's published count.
   1,500 was offered first and has no VA source.
 * Its note says Forge has run on demonstration systems so far, because the

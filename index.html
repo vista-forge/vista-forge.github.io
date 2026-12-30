@@ -240,8 +240,8 @@ document.documentElement.className += " js";
       Together they form one nationwide system that can be managed and improved as a whole.
     </p>
 
-    <!-- The picture of the whole (operator, 2026-12-30): the servers are a
-         10 x 10 square, a picture of the grid and not a count of the 130
+    <!-- The picture of the whole (operator, 2026-12-30): the servers are
+         14 columns by 3 rows, a picture of the grid and not a count of the 130
          systems, drawn by a repeating pattern over the links. Everything
          in the cloud box is one side of the arrow. The outline is the US Census
          Bureau's, simplified from the us-atlas package's nation-albers-10m.
@@ -251,18 +251,18 @@ document.documentElement.className += " js";
       <figcaption class="fig__cap">One nationwide system</figcaption>
       <div class="nation__row">
         <div class="nation__cloud">
-          <svg class="nation__crown" viewBox="0 0 540 74" aria-hidden="true"><path d="M1 74V66C1 46 22 36 44 40C50 18 92 8 120 24C146 -4 214 -4 238 20C268 0 330 0 352 24C380 6 436 10 450 36C486 26 539 40 539 66V74"/></svg>
+          <svg class="nation__crown" viewBox="0 0 540 74" preserveAspectRatio="none" aria-hidden="true"><path d="M1 74V66C1 46 22 36 44 40C50 18 92 8 120 24C146 -4 214 -4 238 20C268 0 330 0 352 24C380 6 436 10 450 36C486 26 539 40 539 66V74"/></svg>
           <div class="nation__box">
             <p class="nation__label">VistA cloud grid</p>
-            <svg class="nation__grid" viewBox="0 0 240 240" role="img"
-                 aria-label="A square grid of VistA servers, each connected to its neighbors.">
+            <svg class="nation__grid" viewBox="4 4 328 64" role="img"
+                 aria-label="A grid of VistA servers, each connected to its neighbors.">
               <defs>
                 <pattern id="nation-server" width="24" height="24" patternUnits="userSpaceOnUse">
                   <g class="nation__server"><rect x="5" y="5" width="14" height="14" rx="2.5"/><path d="M5 9.7h14M5 14.3h14"/></g>
                 </pattern>
               </defs>
-              <path class="nation__links" d="M12 12H228M12 12V228M12 36H228M36 12V228M12 60H228M60 12V228M12 84H228M84 12V228M12 108H228M108 12V228M12 132H228M132 12V228M12 156H228M156 12V228M12 180H228M180 12V228M12 204H228M204 12V228M12 228H228M228 12V228M12 204L36 228M228 204L204 228M12 180L60 228M228 180L180 228M12 156L84 228M228 156L156 228M12 132L108 228M228 132L132 228M12 108L132 228M228 108L108 228M12 84L156 228M228 84L84 228M12 60L180 228M228 60L60 228M12 36L204 228M228 36L36 228M12 12L228 228M228 12L12 228M36 12L228 204M204 12L12 204M60 12L228 180M180 12L12 180M84 12L228 156M156 12L12 156M108 12L228 132M132 12L12 132M132 12L228 108M108 12L12 108M156 12L228 84M84 12L12 84M180 12L228 60M60 12L12 60M204 12L228 36M36 12L12 36"/>
-              <rect width="240" height="240" fill="url(#nation-server)"/>
+              <path class="nation__links" d="M12 12H324M12 36H324M12 60H324M12 12V60M36 12V60M60 12V60M84 12V60M108 12V60M132 12V60M156 12V60M180 12V60M204 12V60M228 12V60M252 12V60M276 12V60M300 12V60M324 12V60M12 36L36 60M324 36L300 60M12 12L60 60M324 12L276 60M36 12L84 60M300 12L252 60M60 12L108 60M276 12L228 60M84 12L132 60M252 12L204 60M108 12L156 60M228 12L180 60M132 12L180 60M204 12L156 60M156 12L204 60M180 12L132 60M180 12L228 60M156 12L108 60M204 12L252 60M132 12L84 60M228 12L276 60M108 12L60 60M252 12L300 60M84 12L36 60M276 12L324 60M60 12L12 60M300 12L324 36M36 12L12 36"/>
+              <rect width="336" height="72" fill="url(#nation-server)"/>
             </svg>
             <p class="nation__layer nation__layer--forge">VistA Forge</p>
             <p class="nation__layer nation__layer--ai">AI and cloud services</p>
