@@ -79,7 +79,8 @@ inline SVG and HTML, for the same reason. What the operator settled:
 * The cloud on the left, a horizontal two-way arrow, the US map on the right,
   **in one row at every width, phones included**. Do not stack it.
 * **The cloud box and the map are the same size**, width and height, and the two
-  bars are as wide as the grid. Rows of servers are what gives way (3 of 14).
+  bars are as wide as the grid, which is **15 servers wide by 5 deep** at every
+  width.
 * **The arrow is at the center of the page.**
 * The servers, under the label **"VistA cloud grid"**, are an illustration,
   not a count. The text beside it still says 130.

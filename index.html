@@ -187,6 +187,11 @@ document.documentElement.className += " js";
      lines and edits made for public release. 4 million is every line of the
      routines both hold, generated ones included: 4,003,019 in foia. 130 is VA's own
      published count of its VistA systems.
+     Over 200 services is Amazon's own published total for all of its cloud
+     (read 30 December 2026), not a count of those cleared for VA's part of it,
+     which is smaller; the card must not say VistA has all of them.
+     Epic as the leading record system is KLAS Research's 2026 report on US
+     acute care hospitals: 43.7%, the largest share, with the next at 21.9%.
      Nearly 40,000 routines and some 450,000 calls from one routine to another
      were counted the same day in the same two systems: 39,421 and 459,362 in
      vehu, 37,773 and 441,710 in foia. -->
@@ -212,7 +217,7 @@ document.documentElement.className += " js";
     </p>
 
     <!-- The picture of the whole (operator, 2026-12-30): the servers are
-         14 columns by 3 rows, a picture of the grid and not a count of the 130
+         15 columns by 5 rows, a picture of the grid and not a count of the 130
          systems, drawn by a repeating pattern over the links. Everything
          in the cloud box is one side of the arrow. The outline is the US Census
          Bureau's, simplified from the us-atlas package's nation-albers-10m.
@@ -225,15 +230,15 @@ document.documentElement.className += " js";
           <svg class="nation__crown" viewBox="0 0 540 74" preserveAspectRatio="none" aria-hidden="true"><path d="M1 74V66C1 46 22 36 44 40C50 18 92 8 120 24C146 -4 214 -4 238 20C268 0 330 0 352 24C380 6 436 10 450 36C486 26 539 40 539 66V74"/></svg>
           <div class="nation__box">
             <p class="nation__label">VistA cloud grid</p>
-            <svg class="nation__grid" viewBox="4 4 328 64" role="img"
+            <svg class="nation__grid" viewBox="4 4 352 112" preserveAspectRatio="none" role="img"
                  aria-label="A grid of VistA servers, each connected to its neighbors.">
               <defs>
                 <pattern id="nation-server" width="24" height="24" patternUnits="userSpaceOnUse">
                   <g class="nation__server"><rect x="5" y="5" width="14" height="14" rx="2.5"/><path d="M5 9.7h14M5 14.3h14"/></g>
                 </pattern>
               </defs>
-              <path class="nation__links" d="M12 12H324M12 36H324M12 60H324M12 12V60M36 12V60M60 12V60M84 12V60M108 12V60M132 12V60M156 12V60M180 12V60M204 12V60M228 12V60M252 12V60M276 12V60M300 12V60M324 12V60M12 36L36 60M324 36L300 60M12 12L60 60M324 12L276 60M36 12L84 60M300 12L252 60M60 12L108 60M276 12L228 60M84 12L132 60M252 12L204 60M108 12L156 60M228 12L180 60M132 12L180 60M204 12L156 60M156 12L204 60M180 12L132 60M180 12L228 60M156 12L108 60M204 12L252 60M132 12L84 60M228 12L276 60M108 12L60 60M252 12L300 60M84 12L36 60M276 12L324 60M60 12L12 60M300 12L324 36M36 12L12 36"/>
-              <rect width="336" height="72" fill="url(#nation-server)"/>
+              <path class="nation__links" d="M12 12H348M12 36H348M12 60H348M12 84H348M12 108H348M12 12V108M36 12V108M60 12V108M84 12V108M108 12V108M132 12V108M156 12V108M180 12V108M204 12V108M228 12V108M252 12V108M276 12V108M300 12V108M324 12V108M348 12V108M12 84L36 108M348 84L324 108M12 60L60 108M348 60L300 108M12 36L84 108M348 36L276 108M12 12L108 108M348 12L252 108M36 12L132 108M324 12L228 108M60 12L156 108M300 12L204 108M84 12L180 108M276 12L180 108M108 12L204 108M252 12L156 108M132 12L228 108M228 12L132 108M156 12L252 108M204 12L108 108M180 12L276 108M180 12L84 108M204 12L300 108M156 12L60 108M228 12L324 108M132 12L36 108M252 12L348 108M108 12L12 108M276 12L348 84M84 12L12 84M300 12L348 60M60 12L12 60M324 12L348 36M36 12L12 36"/>
+              <rect width="360" height="120" fill="url(#nation-server)"/>
             </svg>
             <p class="nation__layer nation__layer--forge">VistA Forge</p>
             <p class="nation__layer nation__layer--ai">AI and cloud services</p>
@@ -261,17 +266,18 @@ document.documentElement.className += " js";
       </li>
       <li>
         <h4>One platform</h4>
-        <p>Both <a href="https://en.wikipedia.org/wiki/VistA">VistA</a> and
-          <a href="https://en.wikipedia.org/wiki/Epic_Systems">Epic</a> were developed in the late 1970s,
-          and both run on the same M technology and database. Today
-          <a href="https://www.intersystems.com/futureva/">every VistA system runs on InterSystems IRIS</a>,
-          the same industry-leading platform that <a href="https://www.intersystems.com/news/intersystems-iris-data-platform-adopted-by-epic-for-its-new-generation-of-high-performance-scalability-and-architecture-flexibility/">runs Epic</a>.</p>
+        <p><a href="https://www.intersystems.com/news/intersystems-iris-data-platform-adopted-by-epic-for-its-new-generation-of-high-performance-scalability-and-architecture-flexibility/">Epic</a>,
+          the leading electronic health record in the private sector, uses the same M technology and
+          data platform as <a href="https://www.intersystems.com/futureva/">VistA</a>: InterSystems
+          IRIS, a reliable, scalable and integrated platform for healthcare data.</p>
       </li>
       <li>
         <h4>One cloud</h4>
         <p><a href="https://veteransengineering.net/veterans-engineering-part-of-largest-ehr-migration-in-history/">Since 2024</a>,
           all 130 systems run in the VA Enterprise Cloud on Amazon Web Services, a
-          <a href="https://department.va.gov/privacy/wp-content/uploads/sites/5/2026/04/FY26VistAAdaptiveMaintenanceVAMPIA.pdf">FedRAMP High, HIPAA-compliant environment</a>.</p>
+          <a href="https://department.va.gov/privacy/wp-content/uploads/sites/5/2026/04/FY26VistAAdaptiveMaintenanceVAMPIA.pdf">FedRAMP High, HIPAA-compliant environment</a>.
+          Amazon Web Services provides
+          <a href="https://docs.aws.amazon.com/whitepapers/latest/aws-overview/introduction.html">over 200 AI and cloud services</a>.</p>
       </li>
     </ul>
 
