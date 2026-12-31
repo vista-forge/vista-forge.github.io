@@ -15,10 +15,13 @@ bottom.
 
 ## The shape, which is the decision
 
-1. **What is VistA?** (`#vista`), the ONE section about VistA: VA's integrated
-   healthcare delivery platform, and **not only an EHR but an integrated
-   hospital management and benefits management system** (the operator's wording,
-   2026-12-30, replacing "far more than an EHR", which read as marketing; said
+1. **What is VistA?** (`#vista`), the ONE section about VistA: the system VA
+   uses to deliver medical care and benefits to veterans ("platform, through
+   which" was clunky), and **not just an EHR but a comprehensive,
+   lifelong, nationwide, integrated veteran care system serving nearly 1,400
+   hospitals and clinics** (VA's 1,380, rounded), with functions specific
+   to veterans and VA, and no claim about what other systems lack (the operator's
+   wording, 2026-12-31; "far more than an EHR" had read as marketing; said
    once, in the opening paragraph: the three cards under it, half EHR, half ERP and
    built by VA, were dropped by the operator on 2026-12-30), then one common
    core, one platform, one cloud. "VistA today" was a section of its own
@@ -44,16 +47,17 @@ because the testing is what lets AI work on VistA.
 
 * Compare VistA with **Epic only**: same M language and database, both on IRIS.
   Name no other record system, and keep every kind of VA politics off the page.
-* **Exactly 130** VistA systems, never "about". **99.62%** is our own count by
+* **"All VistAs", with no number** (operator, 2026-12-31: 130 was too much
+  detail; VA's published count stays in the page's source note). **99.62%** is our own count by
   line between two systems (foia and vehu), so the page says "two systems";
-  for all 130 it says "nearly identical", VA's own published words.
+  for all of them it says "nearly identical", VA's own published words.
 * The **common core** (about 4 million lines) is the centerpiece of the story.
   The page says Forge provides the tools for it, never that Forge manages VA's
   systems: it has run on demonstration systems only.
 * The heading is **one common core, one platform, one cloud** (2026-12-27).
   The operator found "one code base, one database" too geeky; the point is that
-  nearly identical code makes 130 systems manageable as one. Do not bring back
-  "one database": each of the 130 has its own, and what they share, with each
+  nearly identical code makes all VistAs manageable as one. Do not bring back
+  "one database": each VistA has its own, and what they share, with each
   other and with Epic, is the IRIS platform.
 * The three "One ..." cards stay short and free of jargon (2026-12-31): no
   "FedRAMP", no "M technology". "Over 200 AI and cloud services" is Amazon's own
@@ -84,12 +88,13 @@ inline SVG and HTML, for the same reason. What the operator settled:
 
 * The cloud on the left, a horizontal two-way arrow, the US map on the right,
   **in one row at every width, phones included**. Do not stack it.
-* **The cloud box and the map are the same size**, width and height, and the two
-  bars are as wide as the grid, which is **15 servers wide by 5 deep** at every
-  width.
-* **The arrow is at the center of the page.**
+* **The cloud box is a square, as high as the map** (2026-12-31; before that it
+  was as wide as the map too). The two bars are as wide as the grid, which is
+  **10 servers wide by 6 deep** at every width.
+* **The arrow is at the center of the page.** On a phone the cloud and map fill
+  the row instead, so it sits a little to the left.
 * The servers, under the label **"VistA cloud grid"**, are an illustration,
-  not a count. The text beside it still says 130.
+  not a count.
 * The map says **1,380 VA health care facilities**, VA's published count.
   1,500 was offered first and has no VA source.
 * Its note says Forge has run on demonstration systems so far, because the

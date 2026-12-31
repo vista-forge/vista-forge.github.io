@@ -965,8 +965,9 @@ body.is-framed {
 @media (max-width: 800px) { .ones { grid-template-columns: minmax(0, 1fr); } }
 /* the picture of the whole, under "What is VistA?" (operator, 2026-12-30):
    the cloud and its two layers, a two-way arrow, the nation. Always one row,
-   cloud left and map right. THE CLOUD AND THE MAP ARE THE SAME SIZE, in width
-   and in height, and the arrow between them is at the page's center. The
+   cloud left and map right. THE CLOUD IS A SQUARE, AS HIGH AS THE MAP, and the
+   arrow between them is at the page's center (on a phone the two fill the row
+   instead, which puts the arrow a little to the left). The
    row is drawn in its own unit, --u: one pixel where there is room, and a
    fraction of the figure's width where there is not, so the sizes stay equal. */
 .nation { margin: 1.4rem 0 0; background: var(--bg); container-type: inline-size; }
@@ -977,10 +978,10 @@ body.is-framed {
   gap: calc(17.5 * var(--u));
   align-items: center;
 }
-.nation__cloud { width: calc(316 * var(--u)); justify-self: end; }
+.nation__cloud { width: calc(200 * var(--u)); justify-self: end; }
 .nation .nation__map { width: calc(316 * var(--u)); justify-self: start; }
 .nation svg { display: block; width: 100%; height: auto; }
-.nation .nation__crown { height: calc(23 * var(--u)); margin-bottom: -1px; position: relative; overflow: visible; }
+.nation .nation__crown { height: calc(20 * var(--u)); margin-bottom: -1px; position: relative; overflow: visible; }
 .nation__crown path {
   fill: var(--bg-elev);
   stroke: var(--border-bright);
@@ -1007,7 +1008,7 @@ body.is-framed {
 .nation__server { fill: var(--bg); stroke: var(--cyan); stroke-width: 1.7; }
 .nation__layer {
   box-sizing: border-box;
-  height: calc(24 * var(--u));
+  height: calc(21 * var(--u));
   margin: calc(3.5 * var(--u)) 0 0;
   display: flex;
   align-items: center;
@@ -1041,17 +1042,16 @@ body.is-framed {
   .nation { padding: 0.9rem 0.6rem; }
   .nation__row {
     --u: min(1.7px, calc(100cqw / 303));
-    grid-template-columns: minmax(0, 1fr) calc(20 * var(--u)) minmax(0, 1fr);
+    grid-template-columns: calc(107 * var(--u)) calc(20 * var(--u)) calc(169 * var(--u));
+    justify-content: center;
     gap: calc(3 * var(--u));
   }
   .nation__cloud,
-  .nation .nation__map { width: calc(138 * var(--u)); }
-  .nation .nation__crown { height: calc(10 * var(--u)); }
-  /* a little flatter than square, so five rows fit beside the map */
-  .nation .nation__grid { height: calc(34.6 * var(--u)); }
-  .nation__box { padding: 0 calc(4 * var(--u)) calc(3 * var(--u)); border-width: 1.5px; border-radius: 0 0 10px 10px; }
-  .nation__label { margin-bottom: 0; font-size: calc(10 * var(--u)); line-height: calc(11 * var(--u)); }
-  .nation__layer { height: calc(12.5 * var(--u)); margin-top: calc(1.5 * var(--u)); border-width: 1px; border-radius: 4px; font-size: calc(9.5 * var(--u)); }
+  .nation .nation__map { width: 100%; }
+  .nation .nation__crown { height: calc(8 * var(--u)); }
+  .nation__box { padding: 0 calc(3 * var(--u)) calc(3 * var(--u)); border-width: 1.5px; border-radius: 0 0 10px 10px; }
+  .nation__label { margin-bottom: 0; font-size: calc(10 * var(--u)); line-height: calc(10 * var(--u)); }
+  .nation__layer { height: calc(12.5 * var(--u)); margin-top: calc(1.5 * var(--u)); border-width: 1px; border-radius: 4px; font-size: calc(9.2 * var(--u)); }
   .nation__map text { font-size: 80px; }
   .nation__map .nation__num { font-size: 150px; transform: translateY(-22px); }
   .nation__map text:last-child { transform: translateY(18px); }
