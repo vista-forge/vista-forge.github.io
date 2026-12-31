@@ -61,7 +61,8 @@ because the testing is what lets AI work on VistA.
   other and with Epic, is the IRIS platform.
 * The three "One ..." cards stay short and free of jargon (2026-12-31): no
   "FedRAMP", no "M technology". "Over 200 AI and cloud services" is Amazon's own
-  total, so the card credits Amazon and never says VistA has them all.
+  total; those cleared for VA's part of it are fewer. The operator was told so
+  and chose the wording that Amazon provides them to all VistA systems.
   They state the current state only, no history ("Since 2024" was dropped).
 * Every section has the same whitespace on both sides of its divider
   (`--section-pad`), and its heading is the same size, "What is VistA?" included.
