@@ -97,8 +97,10 @@ inline SVG and HTML, for the same reason. What the operator settled:
   not a count.
 * The map says **1,380 VA health care facilities**, VA's published count.
   1,500 was offered first and has no VA source.
-* Its note says Forge has run on demonstration systems so far, because the
-  drawing puts Forge inside the cloud.
+* The two bars under the servers are **"IRIS platform"** and "AI and cloud
+  services" (2026-12-31). Forge is no longer in the drawing, so the note that it
+  has run on demonstration systems only went with it; put that note back if
+  Forge ever returns to the cloud box.
 
 ## Two things the restructure broke, both fixed — expect them again
 
