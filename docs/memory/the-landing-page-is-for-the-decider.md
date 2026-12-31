@@ -55,6 +55,12 @@ because the testing is what lets AI work on VistA.
   nearly identical code makes 130 systems manageable as one. Do not bring back
   "one database": each of the 130 has its own, and what they share, with each
   other and with Epic, is the IRIS platform.
+* The three "One ..." cards stay short and free of jargon (2026-12-31): no
+  "FedRAMP", no "M technology". "Over 200 AI and cloud services" is Amazon's own
+  total, so the card credits Amazon and never says VistA has them all.
+  They state the current state only, no history ("Since 2024" was dropped).
+* Every section has the same whitespace on both sides of its divider
+  (`--section-pad`), and its heading is the same size, "What is VistA?" included.
 * Positive, forward-looking wording for technical readers; no next steps, no
   proposals to VA. Source code is "available on request"; the toolkit is the
   public download.

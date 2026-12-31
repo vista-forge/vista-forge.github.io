@@ -16,6 +16,7 @@
    a choice saved before 2026-10-05, light when there is none. */
 
 :root {
+  --section-pad: 4.5rem;  /* between every section and its divider */
   color-scheme: light;
 
   --bg: #ffffff;
@@ -883,7 +884,7 @@ body.is-framed {
 .hero {
   /* what VistA is, its scope and its common core, in one section
      (operator, 2026-12-27) */
-  padding: 1.75rem 0 2.75rem;
+  padding: 1.75rem 0 var(--section-pad);
   border-bottom: 1px solid var(--border);
   background:
     radial-gradient(60rem 26rem at 18% -8%, var(--vista-wash), transparent 68%),
@@ -1141,7 +1142,7 @@ body.is-framed {
 #main .section { scroll-margin-top: var(--jump-h); }
 #main .section--fold, #main .subsection, #evidence, #today { scroll-margin-top: calc(var(--header-h) + var(--jump-h) + 1rem); }
 
-.section { padding: 4.5rem 0; border-bottom: 1px solid var(--border); }
+.section { padding: var(--section-pad) 0; border-bottom: 1px solid var(--border); }
 .section--flush { border-bottom: none; }
 
 .section__kicker {
@@ -1153,6 +1154,7 @@ body.is-framed {
   margin: 0 0 0.7rem;
 }
 
+.hero h2,
 .section h2 {
   font-size: clamp(1.7rem, 3.4vw, 2.15rem);
   letter-spacing: -0.028em;
@@ -1160,6 +1162,7 @@ body.is-framed {
   margin: 0 0 0.9rem;
   font-weight: 680;
 }
+.hero h2 { margin-top: 2.8rem; }  /* no divider above it: it follows the tagline */
 
 .section__intro {
   color: var(--text-dim);
@@ -1352,6 +1355,8 @@ h3 {
   text-transform: uppercase;
   color: var(--text-faint);
 }
+/* the one fold that is a section of the page keeps the sections' whitespace */
+#technical > .wrap > .fold > .fold__summary { padding: var(--section-pad) 0; }
 .section--fold .fold__title {
   grid-column: 1;
   font-size: clamp(1.5rem, 3vw, 1.95rem);
